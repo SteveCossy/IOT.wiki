@@ -1,0 +1,31 @@
+# Process to get MQTT data on to a map
+### First we need to generate a config file:
+This needs to start with four keys:
+<table ><tr><td>
+Three Cayenne specific settings come from the Cayenne Project Configure settings
+<ul><li>MQTT Username - Required to open this Project
+<li>MQTT Password - Likewise - open Project
+<li>Client ID - Required to access specific data once you have already opened the Project
+<li>Unique Client ID - This is a standard MQTT requirement.  Each process that wants to open the project must have a unique Client ID.<br> The libraries provided by Cayenne don't have any obvious way to handle this.  Perhaps the ClientID used by the library is made up on the fly.  (Perhaps my software should do this ... hummm )  Otherwise only one process could open an MQTT source at a time.  In our case we need two - one to publish MQTT to Cayenne, second to subscribe to Cayenne to get the data back out.
+</td><td >
+<img src="https://raw.githubusercontent.com/SteveCossy/IOT/master/CayenneMQTT/CayenneProjectConfigure.png"  alt="Click the Gear icon on the project header, then select Configure"  width="300" >
+</td></tr></table>
+
+* MkAuthSettings.py <MQTT Password> <MQTT Password> <Client ID> <br>Create a config file, using the [TOML](https://pypi.org/project/toml/) library. <br>Currently this code puts the code into a static file - this needs thinking and fixing
+* RdAuthSettings.py <br>Dumps the current configuration settings, to check you've created it properly
+### Read our data from a sensor to Cayenne:
+* Serial_to_MQTT.py <br>This reads the Pi serial port, parses the data and converts data received into MQTT information that is sent to Cayenne.
+### Get the information from Cayenne, into local files and onto a webpage:
+<ul><li>CayMQTT.html <br>Uses generic [Paho-MQTT](https://pypi.org/project/paho-mqtt/) libraries to get information from Cayenne
+<ul><li> Reads MQTT data from Cayenne <li> Writes csv file</ul>
+<li> csv2json-CayMQTT.py <br>Converts csv file into a geoJason format.  Creates Time variable, which should be done later.
+<ul><li> Reads csv file <li> Writes geoJason file such as RSSILatLong.geojson</ul>
+<li> index.html<br> Contains HTML and Javascript to display the geoJson information nicely.
+<ul><li> Reads geoJson file <li> Provides web page<li>Uses: style.css to be stylish</ul>
+</ul>
+<h3>Other files</h3>
+<ul>
+<li>references.html - list of URLs used to build the above
+<li>requirements.2019-11-25 - superset of libraries required to be imported using pip3 
+<li>cayMQTT_to_csv.py - Old file, to be deleted at some point, after checking
+</ul>
