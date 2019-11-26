@@ -1,6 +1,6 @@
 # Internet of Things Project(s)
 
-* **CayenneMQTT**	All files to get MQTT data from Cayenne on to an OpenStreetMap page
+* **[CayenneMQTT](https://github.com/SteveCossy/IOT/wiki/CayenneMQTT)**	All files to get MQTT data from Cayenne on to an OpenStreetMap page
 * **MQTTupload**	Major accumulation of working files across these projects
 * **OSM-PythonAndLeaflet**	OpenStreetMap related stuff
 * **PicAxe**	Original project, adding Python to a basic temperature sensor
