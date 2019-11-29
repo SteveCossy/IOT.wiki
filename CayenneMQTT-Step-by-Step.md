@@ -3,6 +3,7 @@ These instructions are written for:
 * Installation from a Windows PC
 * Raspbian Lite, from: https://www.raspberrypi.org/downloads/raspbian/
 * Command Line
+
 Install Raspbian on your Micro SD card by following the instructions here: https://www.raspberrypi.org/documentation/installation/installing-images/README.md 
 Enable booting to the command line: https://www.raspberrypi.org/documentation/remote-access/ssh/
 Insert your Micro SD card.  The boot partition will open in File Explorer, probably D:
