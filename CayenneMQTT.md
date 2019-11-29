@@ -1,4 +1,5 @@
 # Process to get MQTT data on to a map
+The essential files for this project are at: https://github.com/SteveCossy/IOT/tree/master/CayenneMQTT
 ### First we need to generate a config file:
 This needs to start with four keys:
 <table ><tr><td>
