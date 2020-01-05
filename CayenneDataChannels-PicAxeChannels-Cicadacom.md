@@ -1,4 +1,5 @@
 ## Cicadacom Structure
+Based largely on https://github.com/SteveCossy/IOT/blob/master/CayenneMQTT/Cicadacom%20LoRaRssi%201910.bas
 <table>
 <tr><td colspan = "6">5 bytes</td><tr>
 <tr>
