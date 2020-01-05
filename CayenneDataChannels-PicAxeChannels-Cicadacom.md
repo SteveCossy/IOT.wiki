@@ -1,3 +1,13 @@
+## Cicadacom Structure
+<table>
+<tr><td colspan = "6">5 bytes</td><tr>
+<tr>
+<td>Header</td><td>PicAxe Channel</td><td>Data low byte</td><td>Data high byte</td><td>Checksum</td>
+</tr><tr>
+<td>:0</td><td>Letter - see below</td><td>xx</td><td>xx</td><td>byte0 XOR byte1 XOR byte2 XOR byte3 XOR byte4</td><td>
+</tr>
+</table>
+<h2> Cicadacom Data Representation </h2>
 <table>
 <tr>
 <td>Data Type</td><td>DO / DI</td><td>Units</td><td>Data Structure</td><td>PicAxe Channel</td><td>Cayenne Channel</td><td>Notes</td>
