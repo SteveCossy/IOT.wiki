@@ -1,13 +1,16 @@
 ## Cicadacom Structure
 Based largely on https://github.com/SteveCossy/IOT/blob/master/CayenneMQTT/Cicadacom%20LoRaRssi%201910.bas
 <table>
-<tr><td colspan = "6">5 bytes</td><tr>
+<tr><td colspan = "7">7 Bytes over whatever radio system between two ASK or LoRa radio etc</td><tr>
 <tr>
-<td>Header</td><td>PicAxe Channel</td><td>Data low byte</td><td>Data high byte</td><td>Checksum</td>
+<td>Synch Header</td><td>Node ID</td><td>PicAxe Channel</td><td>Low byte of Data word</td><td>High byte of Data word</td><td>Checksum</td>
 </tr><tr>
-<td>:0</td><td>Letter - see below</td><td>xx</td><td>xx</td><td>byte0 XOR byte1 XOR byte2 XOR byte3 XOR byte4</td><td>
+<td>':0' (2 bytes) synchronises serial input to start of data packet from background noise etc</td><td>Single numeric ASCII digit 1 ~ 9 identifies what local Node (generally Pi ) or other 'main system' www connected device</td><td>Single Capital A ~ Z identifies what channel is being used - see table below</td><td>Data low byte full 8 bit binary 0 ~ 255</td><td>Data high byte full 8 bit binary 0 ~ 255</td><td>XOR single byte made up of  = Node_ID XOR Channel_ID XOR L_Data XOR H_Data</td><td>
 </tr>
 </table>
+Rx End Error Detection:
+At the RF Rx end these same data are XOR'd with the CS byte and the result will be ZERO = 0 binary IF no individual bits have been corrupted.<br>
+The H data byte + L Data byte make up a 16 bit word.
 <h2> Cicadacom Data Representation </h2>
 <table>
 <tr>
@@ -32,3 +35,15 @@ Based largely on https://github.com/SteveCossy/IOT/blob/master/CayenneMQTT/Cicad
 <td>Slider</td><td>Analog Output</td><td>percent</td><td>byte</td><td>N</td><td>14</td>
 </tr>
 </table>
+The Cicadacom system is completely flexible about channel ID
+This generally this aligns simple to ID field instruments and devices as Cicadacom A, B, C with Cayenne Channels 1,2,3 etc
+All Cicadacom communication data handling within the field / picaxe is a word over the radio in any case
+For the project whether a word or a byte resolution is needed is per use / test case
+
+Lower alpha characters are for 'Sand Pit' testing day to day demo, ease of student simple projects that will come and go.
+
+Channels W,X,Y,Z are generally reserved as system monitoring variables
+W = local temperature... Is your house on fire etc  ( decimal degree C )
+X = Local ambient light... Did you leave the lights on in the attic (wobbly relative number )
+Y = QoS and is critical to know how good your radio link expressed as 100% over last hour LoRa will most likely pin to 100% all the time
+Z = Voltage of the Picaxe / Cicadacom Pi supply voltage in mVolts
