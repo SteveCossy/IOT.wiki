@@ -14,11 +14,11 @@ The H data byte + L Data byte make up a 16 bit word.
 <h2> Cicadacom Data Representation </h2>
 <table>
 <tr>
-<td>Data Type</td><td>DO / DI</td><td>Units</td><td>Data Structure</td><td>PicAxe Channel</td><td>Cayenne Channel</td><td>Notes <div style="font-size:80%;">(<a href=https://github.com/SteveCossy/IOT/blob/master/CayenneMQTT/Serial_to_MQTT.py>mainly from an example of Serial_to_MQTT</a>)</div></td>
+<td>Data Type</td><td>DO / DI</td><td>Units</td><td>Data Structure</td><td>PicAxe Channel</td><td>Cayenne Channel</td><td>Notes (<a href=https://github.com/SteveCossy/IOT/blob/master/CayenneMQTT/Serial_to_MQTT.py>mainly from an example of Serial_to_MQTT</a>)</div></td>
 </tr><tr>
 <td>Logitude-Deg</td><td>Analog Input</td><td>Degrees Whole</td><td>Int</td><td>G</td><td>7</td><td>Divide by '1*-1' Max&nbsp;256</td>
 </tr><tr>
-<td>Logitude-dec</td><td>Analog Input</td><td>Degrees Decimal</td><td>Word</td><td>H</td><td>8</td><td>Divide by 60000 Max&nbsp;65335</td>
+<td>Logitude-dec</td><td>Analog Input</td><td>Degrees Decimal</td><td>Word</td><td>H</td><td>8</td><td>Divide by 60000 (convert betweens seconds and decimals of a degree) Max&nbsp;65335</td>
 </tr><tr>
 <td>Longitude-Deg</td><td>Analog Input</td><td>Degrees Whole</td><td>Int</td><td>I</td><td>9</td><td>Divide by 1 Max&nbsp;256</td>
 </tr><tr>
