@@ -14,25 +14,25 @@ The H data byte + L Data byte make up a 16 bit word.
 <h2> Cicadacom Data Representation </h2>
 <table>
 <tr>
-<td>Data Type</td><td>DO / DI</td><td>Units</td><td>Data Structure</td><td>PicAxe Channel</td><td>Cayenne Channel</td><td>Notes</td>
+<td>Data Type</td><td>DO / DI</td><td>Units</td><td>Data Structure</td><td>PicAxe Channel</td><td>Cayenne Channel</td><td>Notes <div style="font-size:80%;">(<a href=https://github.com/SteveCossy/IOT/blob/master/CayenneMQTT/Serial_to_MQTT.py>mainly from an example of Serial_to_MQTT</a>)</div></td>
 </tr><tr>
-<td>Logitude-Deg</td><td>Analog Input</td><td>Degrees Whole</td><td>Int</td><td>G</td><td>7</td>
+<td>Logitude-Deg</td><td>Analog Input</td><td>Degrees Whole</td><td>Int</td><td>G</td><td>7</td><td>Divide by '1*-1' Max&nbsp;256</td>
 </tr><tr>
-<td>Logitude-dec</td><td>Analog Input</td><td>Degrees Decimal</td><td>Word</td><td>H</td><td>8</td>
+<td>Logitude-dec</td><td>Analog Input</td><td>Degrees Decimal</td><td>Word</td><td>H</td><td>8</td><td>Divide by 60000 Max&nbsp;65335</td>
 </tr><tr>
-<td>Longitude-Deg</td><td>Analog Input</td><td>Degrees Whole</td><td>Int</td><td>I</td><td>9</td>
+<td>Longitude-Deg</td><td>Analog Input</td><td>Degrees Whole</td><td>Int</td><td>I</td><td>9</td><td>Divide by 1 Max&nbsp;256</td>
 </tr><tr>
-<td>Longitude-dec</td><td>Analog Input</td><td>Degrees Decimal</td><td>Int</td><td>J</td><td>10</td>
+<td>Longitude-dec</td><td>Analog Input</td><td>Degrees Decimal</td><td>Int</td><td>J</td><td>10</td><td>Divide by 60000 Max&nbsp;65335</td>
 </tr><tr>
-<td>Data</td><td>Analog Input</td><td>Varies</td><td>Varies</td><td>K</td><td>11</td><td>Variable of interest - eg RSSI</td>
+<td>Data</td><td>Analog Input</td><td>Varies</td><td>Varies</td><td>K</td><td>11</td><td>Variable of interest <br> eg&nbsp;RSSI Divide by 256 Max&nbsp;65335</td>
 <tr>
-<td>Battery</td><td>Analog Input</td><td>millVolts</td><td>Word</td><td>L</td><td>12</td>
+<td>Battery</td><td>Analog Input</td><td>millVolts</td><td>Word</td><td>L</td><td>12</td><td>Divide by 1 Max&nbsp;65335</td>
 </tr>
 <tr>
-<td>Button & Switch</td><td>Digital Output</td><td>Binary</td><td>byte</td><td>M</td><td>13</td>
+<td>Button & Switch</td><td>Digital Output</td><td>Binary</td><td>byte</td><td>M</td><td>13</td><td>Divide by 1 Max&nbsp;500</td>
 </tr>
 <tr>
-<td>Slider</td><td>Analog Output</td><td>percent</td><td>byte</td><td>N</td><td>14</td>
+<td>Slider</td><td>Analog Output</td><td>percent</td><td>byte</td><td>N</td><td>14</td><td>Divide by 1 Max&nbsp;500</td>
 </tr>
 </table>
 The Cicadacom system is completely flexible about channel ID
