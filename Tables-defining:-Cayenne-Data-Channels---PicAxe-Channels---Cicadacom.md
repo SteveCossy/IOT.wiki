@@ -12,6 +12,7 @@ Rx End Error Detection:
 At the RF Rx end these same data are XOR'd with the CS byte and the result will be ZERO = 0 binary IF no individual bits have been corrupted.<br>
 The H data byte + L Data byte make up a 16 bit word.
 <h2> Cicadacom Data Representation </h2>
+Note - this is implemented in the <a href=https://github.com/SteveCossy/IOT/blob/master/LoRaReAd/MQTTUtils.py> MQTTUtils </a> library.
 <table>
 <tr>
 <td>Data Type</td><td>DO / DI</td><td>Units</td><td>Data Structure</td><td>PicAxe Channel</td><td>Cayenne Channel</td><td>Notes (<a href=https://github.com/SteveCossy/IOT/blob/master/CayenneMQTT/Serial_to_MQTT.py>mainly from an example of Serial_to_MQTT</a>)</div></td>
