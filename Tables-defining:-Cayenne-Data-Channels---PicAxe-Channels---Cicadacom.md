@@ -34,6 +34,9 @@ The H data byte + L Data byte make up a 16 bit word.
 <tr>
 <td>Slider</td><td>Analog Output</td><td>percent</td><td>byte</td><td>N</td><td>14</td><td>Divide by 1 Max&nbsp;500</td>
 </tr>
+<tr>
+<td>GPS Location</td><td>DI</td><td>Lat Lon Altitude (Tuple)</td><td>Lat Lon Height Tuple</td><td>O</td><td>15</td><td>Divide Lat Lon by&nbsp;60000 Max&nbsp;65335 Accept&nbsp;Alt</td>
+</tr>
 </table>
 The Cicadacom system is completely flexible about channel ID
 This generally this aligns simple to ID field instruments and devices as Cicadacom A, B, C with Cayenne Channels 1,2,3 etc
