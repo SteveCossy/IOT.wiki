@@ -35,7 +35,7 @@ The H data byte + L Data byte make up a 16 bit word.
 <td>Slider</td><td>Analog Output</td><td>percent</td><td>byte</td><td>N</td><td>14</td><td>Divide by 1 Max&nbsp;500</td>
 </tr>
 <tr>
-<td>GPS Location</td><td>DI</td><td>Lat Lon Altitude [List]</td><td>gps 'm'</td><td>O</td><td>15</td><td>Ref Channels G,H,I,J above.</td>
+<td>GPS Location</td><td>DI</td><td>Lat Lon Altitude [List]</td><td>gps 'm'</td><td>O</td><td>15</td><td>Needs to be past as a list.  Proprocess each part as per Channels G,H,I,J above.</td>
 </tr>
 </table>
 The Cicadacom system is completely flexible about channel ID
