@@ -38,6 +38,9 @@ Note - this is implemented in the <a href=https://github.com/SteveCossy/IOT/blob
 <tr>
 <td>GPS Location</td><td>DI</td><td>Lat Lon Altitude [List]</td><td>gps 'm'</td><td>O</td><td>15</td><td>Needs to be past as a list.  Proprocess each part as per Channels G,H,I,J above.</td>
 </tr>
+<tr>
+<td>RSSI</td><td>DI</td><td>float</td><td>Byte</td><td>V</td><td>22</td><td>Read from receiving LoRa 1268 module</td>
+</tr>
 </table>
 The Cicadacom system is completely flexible about channel ID
 This generally this aligns simple to ID field instruments and devices as Cicadacom A, B, C with Cayenne Channels 1,2,3 etc
