@@ -41,6 +41,12 @@ Note - this is implemented in the <a href=https://github.com/SteveCossy/IOT/blob
 <tr>
 <td>RSSI</td><td>DI</td><td>float</td><td>Byte</td><td>V</td><td>22</td><td>Read from receiving LoRa 1268 module</td>
 </tr>
+<tr>
+<td> </td><td> </td><td></td><td></td><td></td><td></td><td></td>
+</tr>
+<tr>
+<td>Errors</td><td>DI</td><td></td><td>Byte</td><td></td><td>40</td><td>Error reported from LoRa receiver.</td>
+</tr>
 </table>
 The Cicadacom system is completely flexible about channel ID
 This generally this aligns simple to ID field instruments and devices as Cicadacom A, B, C with Cayenne Channels 1,2,3 etc
