@@ -1,6 +1,6 @@
 # Internet of Things Project(s)
 
-Most information about development of this project will be found in the the Issues discussions.  Overall information is in the [Jump to the Operation pages](https://github.com/SteveCossy/IOT/wiki/Operation) wiki.
+Most information about development of this project will be found in the the [Issues discussions](https://github.com/SteveCossy/IOT/issues?utf8=%E2%9C%93&q=is%3Aissue).  Overall information is in the [Operation](https://github.com/SteveCossy/IOT/wiki/Operation) wiki pages.
 
 * **[Description of contents of this folder](https://github.com/SteveCossy/IOT/wiki/LoRaReAd)** Files created to get data direct from LoRa module to Pi
 * **[CayenneMQTT](https://github.com/SteveCossy/IOT/wiki/CayenneMQTT)**	All files to get MQTT data from Cayenne on to an OpenStreetMap page
