@@ -45,7 +45,7 @@ Note - this is implemented in the <a href=https://github.com/SteveCossy/IOT/blob
 <td> </td><td> </td><td></td><td></td><td></td><td></td><td></td>
 </tr>
 <tr>
-<td>Errors</td><td>DI</td><td></td><td>Byte</td><td></td><td>40</td><td>Error reported from LoRa receiver.</td>
+<td>Errors</td><td>DI</td><td></td><td>Byte</td><td>Err</td><td>40</td><td>Error reported from LoRa receiver.</td>
 </tr>
 </table>
 The Cicadacom system is completely flexible about channel ID
