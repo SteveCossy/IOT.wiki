@@ -2,7 +2,7 @@
 
 Most information about development of this project will be found in the the [Issues discussions](https://github.com/SteveCossy/IOT/issues?utf8=%E2%9C%93&q=is%3Aissue).  Overall information is in the [Operation](https://github.com/SteveCossy/IOT/wiki/Operation) wiki pages.
 
-* **[Description of contents of this folder](https://github.com/SteveCossy/IOT/wiki/LoRaReAd)** Files created to get data direct from LoRa module to Pi
+* **[LoRaReAd](https://github.com/SteveCossy/IOT/wiki/LoRaReAd)** Files created to get data direct from LoRa module to Pi
 * **[CayenneMQTT](https://github.com/SteveCossy/IOT/wiki/CayenneMQTT)**	All files to get MQTT data from Cayenne on to an OpenStreetMap page
 * **MQTTupload**	Major accumulation of working files across these projects
 * **OSM-PythonAndLeaflet**	OpenStreetMap related stuff
