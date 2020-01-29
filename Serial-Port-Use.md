@@ -29,3 +29,4 @@ To assign the correct serial port value, regardless of Pi model, use something l
 `from MQTTUtils import PiSerial`<br>
 `SERIAL_PORT = PiSerial()['Onboard']`
 
+Example is here: [https://github.com/SteveCossy/IOT/blob/master/LoRaReAd/LoRa_to_MQTT.py](https://github.com/SteveCossy/IOT/blob/master/LoRaReAd/LoRa_to_MQTT.py)
