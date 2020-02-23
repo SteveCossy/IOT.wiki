@@ -1,5 +1,8 @@
 
 2020 Feb 24 - Settings from Random Data Generator
-![](https://photos.app.goo.gl/Kw2fKkRqaBhdYyZM6)
+
+![](https://raw.githubusercontent.com/SteveCossy/Images/master/2020-02-24.png)
+
+Other settings coming soon
 
 
