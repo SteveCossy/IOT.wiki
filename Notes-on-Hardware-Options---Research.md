@@ -1,10 +1,10 @@
-From: Andrew Hornblow <picaxe@gmail.com>
+From: Andrew Hornblow
 
 Date: Mon, 24 Feb 2020 at 12:43
 
 Subject: Re: Interesting looking at irregularities
 
-To: Steve Cosgrove <steve@rata.co.nz>
+To: Steve Cosgrove
 
 
 Might be worth comparing with a non serial project and then with a
