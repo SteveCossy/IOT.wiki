@@ -11,7 +11,7 @@ DO:
 - E.g. Measure and  transmit as a parallel variable = What percentage of GOOD packets were seen by the Pi
 - Transmit this variable as a % of last 100 transmissions rolling total into the system for monitoring and plotting
 
-1. Same idea but we use the ser.write to echo the data from the brain of the Pi
+2. Same idea but we use the ser.write to echo the data from the brain of the Pi
 - Why ?  Because there may be issues with the 2nd grade ttyS0
 - I suspect this Could be an issue...
 - We can prove this easy enough by substituting a Liam Lead ttyUSB0 that is possibly much more robust
