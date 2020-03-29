@@ -48,8 +48,7 @@ pi@raspberrypi:~ $ dmesg | grep -iC 4 rtl
 [ 1631.540529] r8712u 1-1.5:1.0 wlan0: 2 RCR=0x553f00e
 [ 1633.660254] IPv6: ADDRCONF(NETDEV_UP): wlan0: link is not ready
 [ 1638.870058] IPv6: ADDRCONF(NETDEV_UP): wlan0: link is not ready
-pi@raspberrypi:~ $ cat /proc/
-Display all 132 possibilities? (y or n)
+
 pi@raspberrypi:~ $ cat /proc/net/wireless
 Inter-| sta-|   Quality        |   Discarded packets               | Missed | WE
  face | tus | link level noise |  nwid  crypt   frag  retry   misc | beacon | 22
