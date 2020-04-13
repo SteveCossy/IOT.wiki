@@ -1,3 +1,4 @@
+Photos: [https://goo.gl/photos/wae2SBc4tPGF72ve7](https://goo.gl/photos/wae2SBc4tPGF72ve7)
 ### 14 April 2020
 I have soldered up my bare LoRa 1268 ($10nz landed) units as slim jim low cost version options.
 
