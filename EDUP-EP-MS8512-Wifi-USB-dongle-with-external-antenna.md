@@ -1,7 +1,8 @@
 ![Photo of EDUP EP-MS8512](https://www.ansrains.co.zw/image/cache/catalog/products/0221806ep-ms8512-original-edup-300-mbps-wireless-usb-adapter-80211b-g-n-wifi-usb-wifi-card-with-6dbi-antenn-228x228.jpg)
 <p>
 https://www.ansrains.co.zw/index.php?route=product/product&product_id=324
-<p>[Interesting WiFi speed benchmarking page.](https://netbeez.net/blog/raspberry-pi-3b-iperf-wifi-performance/)
+</p><p>
+[Interesting WiFi speed benchmarking page.](https://netbeez.net/blog/raspberry-pi-3b-iperf-wifi-performance/)
 <p>
 <pre>
 pi@raspberrypi:~ $ dmesg | grep -iC 4 rtl
