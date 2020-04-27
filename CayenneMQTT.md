@@ -1,5 +1,6 @@
 # Process to get MQTT data on to a map
-The essential files for this project are at: https://github.com/SteveCossy/IOT/tree/master/CayenneMQTT
+The essential files for this part of the project are in the [CayenneMQTT](https://github.com/SteveCossy/IOT/tree/master/CayenneMQTT) folder. This is an original folder and once contained all required scripts.  Some have been moved to the [LoRa Read](https://github.com/SteveCossy/IOT/wiki/LoRaReAd) page.
+
 ### First we need to generate a config file:
 This needs to start with four keys:
 <table ><tr><td>
@@ -15,7 +16,7 @@ Three Cayenne specific settings come from the Cayenne Project Configure settings
 * MkAuthSettings.py <MQTT Password> <MQTT Password> <Client ID> <br>Create a config file, using the [TOML](https://pypi.org/project/toml/) library. <br>Currently this code puts the code into a static file - this needs thinking and fixing
 * RdAuthSettings.py <br>Dumps the current configuration settings, to check you've created it properly
 ### Read our data from a sensor to Cayenne:
-* This is covered in detail on the [LoRa Read page](https://github.com/SteveCossy/IOT/wiki/LoRaReAd).
+* This is covered in detail on the [LoRa Read](https://github.com/SteveCossy/IOT/wiki/LoRaReAd) page.
 ### Python code to get the information from Cayenne, into local files:
 <ul><li>cayMQTT_to_csv.html <br>Uses generic [Paho-MQTT](https://pypi.org/project/paho-mqtt/) libraries to get information from Cayenne.  The generic libraries are used because this is a very simple operation so I want to retain control over it, without introducing the far more multi-purpose Cayenne specific libraries.  It is envisaged that at some stage a different MQTT broker might be used.
 <ul><li> Reads MQTT data from Cayenne <li> Writes csv file</ul>
@@ -40,7 +41,7 @@ This code is a combination and client side and server side scripts.
 
 <h3>Other files</h3>
 <ul>
-<li> <b>CayenneProjectConfigure.png</b> Documentation for another Wiki page.
+<li> <b>CayenneProjectConfigure.png</b> Documentation used above and on another Wiki page.
 
 <li> <b>README.rst</b> Readme file for this folder.
 </ul>
