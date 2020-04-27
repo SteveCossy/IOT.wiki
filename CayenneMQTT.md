@@ -24,6 +24,9 @@ Three Cayenne specific settings come from the Cayenne Project Configure settings
 <li> index.html<br> Contains HTML and Javascript to display the geoJson information nicely.
 <ul><li> Reads geoJson file <li> Provides web page<li>Uses: style.css to be stylish</ul>
 </ul>
+
+Both these sets of scripts, and others, use various text file (TOML or csv) to store data externally.  These files are described [here](https://github.com/SteveCossy/IOT/wiki/External-file-formats).
+
 <h3>Other files</h3>
 <ul>
 <li>references.html - list of URLs used to build the above
