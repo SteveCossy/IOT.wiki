@@ -1,4 +1,7 @@
-# Process to get MQTT data on to a map
+## Scripts that get data from an MQTT broker (such as [Cayenne](https://developers.mydevices.com/cayenne/docs/intro/) or [Mosquitto](https://mosquitto.org/))<br> ... and into:
+* backup csv files.
+* on to a map if asked.
+
 The essential files for this part of the project are in the [CayenneMQTT](https://github.com/SteveCossy/IOT/tree/master/CayenneMQTT) folder. This is an original folder and once contained all required scripts.  Some have been moved to the [LoRa Read](https://github.com/SteveCossy/IOT/wiki/LoRaReAd) page.
 
 ### First we need to generate a config file:
