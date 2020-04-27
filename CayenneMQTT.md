@@ -9,7 +9,7 @@ Three Cayenne specific settings come from the Cayenne Project Configure settings
 <li>Client ID - Required to access specific data once you have already opened the Project
 <li>Unique Client ID - This is a standard MQTT requirement.  Each process that wants to open the project must have a unique Client ID.<br> The libraries provided by Cayenne don't have any obvious way to handle this.  Perhaps the ClientID used by the library is made up on the fly.  (Perhaps my software should do this ... hummm )  Otherwise only one process could open an MQTT source at a time.  In our case we need two - one to publish MQTT to Cayenne, second to subscribe to Cayenne to get the data back out.
 </td><td >
-<img src="https://raw.githubusercontent.com/SteveCossy/IOT/master/CayenneMQTT/CayenneProjectConfigure.png"  alt="Click the Gear icon on the project header, then select Configure"  width="300" >
+<img src="https://raw.githubusercontent.com/SteveCossy/IOT/master/CayenneMQTT/CayenneProjectConfigure.png"  alt="Click the Gear icon on the project header, then select Configure"  width="300" > (Right-Click image and open in a new tab to view.)
 </td></tr></table>
 
 * MkAuthSettings.py <MQTT Password> <MQTT Password> <Client ID> <br>Create a config file, using the [TOML](https://pypi.org/project/toml/) library. <br>Currently this code puts the code into a static file - this needs thinking and fixing
