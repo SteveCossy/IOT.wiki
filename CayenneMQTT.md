@@ -17,7 +17,7 @@ Three Cayenne specific settings come from the Cayenne Project Configure settings
 ### Read our data from a sensor to Cayenne:
 * This is covered in detail on the [LoRa Read page](https://github.com/SteveCossy/IOT/wiki/LoRaReAd).
 ### Get the information from Cayenne, into local files and onto a webpage:
-<ul><li>CayMQTT.html <br>Uses generic [Paho-MQTT](https://pypi.org/project/paho-mqtt/) libraries to get information from Cayenne
+<ul><li>cayMQTT_to_csv.html <br>Uses generic [Paho-MQTT](https://pypi.org/project/paho-mqtt/) libraries to get information from Cayenne.  The generic libraries are used because this is a very simple operation so I want to retain control over it, without introducing the far more multi-purpose Cayenne specific libraries.  It is envisaged that at some stage a different MQTT broker might be used.
 <ul><li> Reads MQTT data from Cayenne <li> Writes csv file</ul>
 <li> csv2json-CayMQTT.py <br>Converts csv file into a geoJason format.  Creates Time variable, which should be done later.
 <ul><li> Reads csv file <li> Writes geoJason file such as RSSILatLong.geojson</ul>
