@@ -15,7 +15,7 @@ Three Cayenne specific settings come from the Cayenne Project Configure settings
 * MkAuthSettings.py <MQTT Password> <MQTT Password> <Client ID> <br>Create a config file, using the [TOML](https://pypi.org/project/toml/) library. <br>Currently this code puts the code into a static file - this needs thinking and fixing
 * RdAuthSettings.py <br>Dumps the current configuration settings, to check you've created it properly
 ### Read our data from a sensor to Cayenne:
-* Serial_to_MQTT.py <br>This reads the Pi serial port, parses the data and converts data received into MQTT information that is sent to Cayenne.
+* This is covered in detail on the [LoRa Read page](https://github.com/SteveCossy/IOT/wiki/LoRaReAd).
 ### Get the information from Cayenne, into local files and onto a webpage:
 <ul><li>CayMQTT.html <br>Uses generic [Paho-MQTT](https://pypi.org/project/paho-mqtt/) libraries to get information from Cayenne
 <ul><li> Reads MQTT data from Cayenne <li> Writes csv file</ul>
