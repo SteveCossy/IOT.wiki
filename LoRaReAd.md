@@ -9,6 +9,8 @@
 
 **SensorLib.py** contains all functions required to read the serial and onboard sensors.
 
+Both these sets of scripts, and others, use various text file (TOML or csv) to store data externally.  These files are described [here](https://github.com/SteveCossy/IOT/wiki/External-file-formats).
+
 **MQTTUtils.py** contains other common routines to make these Python scripts work.
 
 **LoRa_to_MQTT.py** Old version of **Thread_to_MQTT.py** which does very similar functions, but doesn't use threads.  Only kept for reference.
