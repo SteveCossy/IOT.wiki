@@ -24,7 +24,7 @@ Three Cayenne specific settings come from the Cayenne Project Configure settings
 <ul><li>cayMQTT_to_csv.html <br>Uses generic [Paho-MQTT](https://pypi.org/project/paho-mqtt/) libraries to get information from Cayenne.  The generic libraries are used because this is a very simple operation so I want to retain control over it, without introducing the far more multi-purpose Cayenne specific libraries.  It is envisaged that at some stage a different MQTT broker might be used.
 <ul><li> Reads MQTT data from Cayenne <li> Writes csv file</ul>
 <li> csv2json-CayMQTT.py <br>Converts csv file into a geoJason format.  Creates Time variable, which should be done later.
-<ul><li> Reads csv file <li> Writes geoJason file such as RSSILatLong.geojson [which can then be used to place pins on a map like this](http://students.pcsupport.ac.nz/OSM/?RSSILatLong.geojson.ZealandiaDec2019). </ul>
+<ul><li> Reads csv file <li> Writes geoJason file such as RSSILatLong.geojson <a href=http://students.pcsupport.ac.nz/OSM/?RSSILatLong.geojson.ZealandiaDec2019> which can then be used to place pins on a map like this</a>. </ul>
 </ul>
 
 Both these sets of scripts, and others, use various text file (TOML or csv) to store data externally.  These files are described [here](https://github.com/SteveCossy/IOT/wiki/External-file-formats).
