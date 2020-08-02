@@ -71,9 +71,9 @@ Channels 7,8,9,10,11,12 as listed above.
 (47) Ext Temp
 
 
-|ASCCI (Dec)|PicAxe|Cayenne
-|65|A|1
-|66|B|2
+|ASCCI (Dec)|PicAxe|Cayenne|
+|65|A|1|
+|66|B|2|
 |67|C|3
 |68|D|4
 |69|E|5
