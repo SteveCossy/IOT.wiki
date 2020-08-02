@@ -70,8 +70,9 @@ Channels 7,8,9,10,11,12 as listed above.
 (46) Wifi Level Quality
 (47) Ext Temp
 
+## Conversion Table
 
-##|ASCCII (Dec)|PicAxe|Cayenne|
+|ASCCII (Dec)|PicAxe|Cayenne|
 |--- |--- |--- |--- |--- |
 |65|A|1|
 |66|B|2|
