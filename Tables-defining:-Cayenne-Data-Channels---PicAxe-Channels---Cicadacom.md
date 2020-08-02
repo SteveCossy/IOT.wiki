@@ -11,13 +11,13 @@ At the RF Rx end these same data are XOR'd with the CS byte and the result will 
 The H data byte + L Data byte make up a 16 bit word.
 ## Cicadacom Data Representation
 Note - this is implemented in the [MQTTUtils](https://github.com/SteveCossy/IOT/blob/master/LoRaReAd/MQTTUtils.py) library.
-|Data Type|DO / DI|Units|Data Structure|PicAxe Channel|||
+|Data Type|DO / DI|Units|Data Structure|PicAxe Channel|Cayenne Channel|Modification of raw sensor data|
 |--- |--- |--- |--- |--- |--- |--- |
 |Logitude-Deg|Analog Input|Degrees Whole|Int|G|7|Divide by '1*-1' (We are always in Southern Hemisphere!) Max 256|
 |Logitude-dec|Analog Input|Degrees Decimal|Word|H|8|Divide by 60000 (convert betweens seconds and decimals of a degree) Max 65335|
 |Longitude-Deg|Analog Input|Degrees Whole|Int|I|9|Divide by 1 Max 256|
 |Longitude-dec|Analog Input|Degrees Decimal|Int|J|10|Divide by 60000 Max 65335|
-|Data|Analog Input|Varies|Varies|K|11|Variable of interest  eg RSSI Divide by 256 Max 65335|
+|RSSI from Dorji 1268 module|Analog Input|Varies|Varies|K|11|Divide by 256|
 |Battery|Analog Input|millVolts|Word|L|12|Divide by 1 Max 65335|
 |Button & Switch|Digital Output|Binary|byte|M|13|Divide by 1 Max 500|
 |Slider|Analog Output|percent|byte|N|14|Divide by 1 Max 500|
@@ -54,7 +54,13 @@ Channels 7,8,9,10,11,12 as listed above.
 (20) Kihi-02 Temp inside box (Deg C)
 (21) Kihi-02 Sequence Nbr for QOS check
 (22) Kihi-02 Battery Voltage (mV)
-
+**## Kihi-04 - Robust GPS**
+**(25) Logitude-Deg**
+**(26) Logitude-dec**
+**(27) Longitude-Deg**
+**(28) Longitude-dec**
+**(29) RSSI**
+**(30) Battery**
 ## ZIP Gateway - internal values
 (40) Status-Polybox-64e2ac
 (41) CPU Temp
@@ -65,6 +71,68 @@ Channels 7,8,9,10,11,12 as listed above.
 (47) Ext Temp
 
 
-
+|ASCCI (Dec)|PicAxe|Cayenne
+|65|A|1
+|66|B|2
+|67|C|3
+|68|D|4
+|69|E|5
+|70|F|6
+|71|G|7
+|72|H|8
+|73|I|9
+|74|J|10
+|75|K|11
+|76|L|12
+|77|M|13
+|78|N|14
+|79|O|15
+|80|P|16
+|81|Q|17
+|82|R|18
+|83|S|19
+|84|T|20
+|85|U|21
+|86|V|22
+|87|W|23
+|88|X|24
+|89|Y|25
+|90|Z|26
+|91|[|27
+|92|\|28
+|93|]|29
+|94|^|30
+|95|_|31
+|96|`|32
+|97|a|33
+|98|b|34
+|99|c|35
+|100|d|36
+|101|e|37
+|102|f|38
+|103|g|39
+|104|h|40
+|105|i|41
+|106|j|42
+|107|k|43
+|108|l|44
+|109|m|45
+|110|n|46
+|111|o|47
+|112|p|48
+|113|q|49
+|114|r|50
+|115|s|51
+|116|t|52
+|117|u|53
+|118|v|54
+|119|w|55
+|120|x|56
+|121|y|57
+|122|z|58
+|123|{|59
+|124|||60
+|125|}|61
+|126|~|62
 
 
