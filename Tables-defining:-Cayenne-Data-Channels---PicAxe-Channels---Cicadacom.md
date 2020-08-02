@@ -55,12 +55,15 @@ Channels 7,8,9,10,11,12 as listed above.
 (21) Kihi-02 Sequence Nbr for QOS check
 (22) Kihi-02 Battery Voltage (mV)
 ## Kihi-04 - Robust GPS
-**(25) Logitude-Deg**
-**(26) Logitude-dec**
-**(27) Longitude-Deg**
-**(28) Longitude-dec**
-**(29) RSSI**
-**(30) Battery**
+|Cayenne Channel| Function (ref table above)
+|---|
+|(25) |Logitude-Deg
+|(26) |Logitude-dec
+|(27) |Longitude-Deg
+|(28) |Longitude-dec
+|(29) |RSSI
+|(30) |Battery
+
 ## ZIP Gateway - internal values
 (40) Status-Polybox-64e2ac
 (41) CPU Temp
