@@ -56,7 +56,7 @@ Channels 7,8,9,10,11,12 as listed above.
 (22) Kihi-02 Battery Voltage (mV)
 ## Kihi-04 - Robust GPS
 |Cayenne Channel| Function (ref table above)
-|---|
+|---|---
 |(25) |Logitude-Deg
 |(26) |Logitude-dec
 |(27) |Longitude-Deg
