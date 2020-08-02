@@ -1,5 +1,5 @@
 ## Cicadacom Structure
-Based largely on [https://github.com/SteveCossy/IOT/blob/master/PicAxe/Cicadacom LoRaRssi 1910.bas](https://github.com/SteveCossy/IOT/blob/master/PicAxe/Cicadacom%20LoRaRssi%201910.bas)
+Based largely on [https://github.com/SteveCossy/IOT/blob/master/PicAxe/Cicadacom LoRaRssi 1910.bas](https://github.com/SteveCossy/IOT/blob/master/PicAxe/Cicadacom%20LoRaRssi%201910.bas), but tends to vary with each sensor created.
 ([Tables created online from HTML.](https://jmalarcon.github.io/markdowntables/))
 |7 Bytes   |over whatever radio system|between two ASK|or LoRa |radio etc||
 |--- |--- |--- |--- |--- |--- |
@@ -39,3 +39,32 @@ W = local temperature... Is your house on fire etc  ( decimal degree C )
 X = Local ambient light... Did you leave the lights on in the attic (wobbly relative number )
 Y = QoS and is critical to know how good your radio link expressed as 100% over last hour LoRa will most likely pin to 100% all the time
 Z = Voltage of the Picaxe / Cicadacom Pi supply voltage in mVolts
+
+# 'Current' sensors:
+Updated 2 August 2020
+## Portable GPS Sensor
+Channels 7,8,9,10,11,12 as listed above.
+## Kihi-01
+(1) Moisture
+(2) Ambient Temp
+(3) Seq Nbr
+(4) Solar Batt Lvl
+## Kihi-02
+(19) Kihi-02 Moisture Level inside box (Rh%)
+(20) Kihi-02 Temp inside box (Deg C)
+(21) Kihi-02 Sequence Nbr for QOS check
+(22) Kihi-02 Battery Voltage (mV)
+
+## ZIP Gateway - internal values
+(40) Status-Polybox-64e2ac
+(41) CPU Temp
+(43) Load Avg %
+(44) Disk Used %
+(45) Wifi Link Quality
+(46) Wifi Level Quality
+(47) Ext Temp
+
+
+
+
+
