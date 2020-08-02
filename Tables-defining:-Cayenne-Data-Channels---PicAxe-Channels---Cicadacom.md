@@ -73,7 +73,7 @@ Channels 7,8,9,10,11,12 as listed above.
 ## Conversion Table
 
 |ASCCII (Dec)|PicAxe|Cayenne|
-|--- |--- |--- |--- |--- |
+|--- |--- |--- |
 |65|A|1|
 |66|B|2|
 |67|C|3
