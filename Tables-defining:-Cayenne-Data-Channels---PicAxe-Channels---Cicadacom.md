@@ -54,7 +54,7 @@ Channels 7,8,9,10,11,12 as listed above.
 (20) Kihi-02 Temp inside box (Deg C)
 (21) Kihi-02 Sequence Nbr for QOS check
 (22) Kihi-02 Battery Voltage (mV)
-**## Kihi-04 - Robust GPS**
+## Kihi-04 - Robust GPS
 **(25) Logitude-Deg**
 **(26) Logitude-dec**
 **(27) Longitude-Deg**
@@ -71,7 +71,8 @@ Channels 7,8,9,10,11,12 as listed above.
 (47) Ext Temp
 
 
-|ASCCI (Dec)|PicAxe|Cayenne|
+##|ASCCII (Dec)|PicAxe|Cayenne|
+|--- |--- |--- |--- |--- |
 |65|A|1|
 |66|B|2|
 |67|C|3
