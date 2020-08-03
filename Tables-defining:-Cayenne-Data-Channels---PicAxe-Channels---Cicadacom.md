@@ -75,7 +75,7 @@ Channels 7,8,9,10,11,12 as listed above.
 
 ## Conversion Table
 
-|ASCCI (Dec)|PicAxe|Cayenne|
+|ASCII (Dec)|PicAxe|Cayenne|
 | --- | --- | --- |
 |65|A|1|
 |66|B|2|
