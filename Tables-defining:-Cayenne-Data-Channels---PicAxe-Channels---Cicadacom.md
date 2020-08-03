@@ -73,6 +73,18 @@ Channels 7,8,9,10,11,12 as listed above.
 (46) Wifi Level Quality
 (47) Ext Temp
 
+
+## Kihi-04 - Robust GPS - Proposed dropping of ASCII characters
+|PicAxe & Cayenne Channels| Function (ref table above)
+|---|---
+| 65 | Logitude-Deg
+| 66 | Logitude-dec
+| 67 | Longitude-Deg
+| 68 | Longitude-dec
+| 69 | RSSI
+| 70 | Battery
+
+
 ## Conversion Table
 
 |ASCII (Dec)|PicAxe|Cayenne|
