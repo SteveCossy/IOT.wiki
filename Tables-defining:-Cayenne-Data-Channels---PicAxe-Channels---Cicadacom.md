@@ -57,12 +57,12 @@ Channels 7,8,9,10,11,12 as listed above.
 ## Kihi-04 - Robust GPS
 |PicAxe (Cayenne) Channels| Function (ref table above)
 |---|---
-| Y (25) |Logitude-Deg
-| Z (26) |Logitude-dec
-| [ (27) |Longitude-Deg
-| \ (28) |Longitude-dec
-| ] (29) |RSSI
-| ^ (30) |Battery
+| [ (27) |Logitude-Deg
+| \ (28) |Logitude-dec
+| ] (29) |Longitude-Deg
+| ^ (30) |Longitude-dec
+| _ (31) |RSSI
+| ` (32) Battery
 
 ## ZIP Gateway - internal values
 (40) Status-Polybox-64e2ac
