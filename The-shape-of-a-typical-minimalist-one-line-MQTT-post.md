@@ -60,6 +60,6 @@ Andrew's skeleton code / outline....
 > wait 5
 
 # References
-[Product Specification](https://docs.ai-thinker.com/_media/esp8266/docs/esp-12f_product_specification_en.pdf)
+[ESP8266 Product Specification](https://docs.ai-thinker.com/_media/esp8266/docs/esp-12f_product_specification_en.pdf)
 
 [ESP8266 AT Command Examples](https://www.espressif.com/sites/default/files/documentation/4b-esp8266_at_command_examples_en.pdf)
