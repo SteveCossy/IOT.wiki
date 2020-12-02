@@ -13,6 +13,7 @@ One of our team, Andrew Hornblow, has previously provided technical support to s
 * From Dunedin the [Sounding](http://urbandreambrokerage.org.nz/soundings) was an excellent example of technology playing a part in community engagement.  Something similar might be suitable for this project.
 * There will be potential for including pest trapping, which could be assisted with [electronic lures](https://youtu.be/dqfi-GTrOPE?t=127).  [The kids version of this story starts 3:28 into this video.](https://www.tvnz.co.nz/shows/kea-kids-news/episodes/s2-e11)
 
+Introducing the current team:
 * Andrew's <andrew.hornblow@gmail.com> passion is STEM education in all forms.  He has experience at introducing science, technology, engineering and maths to all levels of compulsory education.
 
 * Steve Cosgrove <steve@rata.co.nz> is a senior lecturer who will bring his experience with Internet of Things (IoT) research to the project.
