@@ -29,4 +29,4 @@ Entire Ngamatapouri School roll in their stream beside with water level sensor (
 * Oliver Seiler <oliver@seiler.kiwi>
 
 ## Other resources and references
-Some ideas on how to use the Internet: [How women helped build the internet, and why it matters](https://www.theverge.com/2018/3/5/17071792/broad-band-claire-evans-interview-women-internet).
+Some ideas on how to use the Internet for societal good: [How women helped build the internet, and why it matters](https://www.theverge.com/2018/3/5/17071792/broad-band-claire-evans-interview-women-internet).
