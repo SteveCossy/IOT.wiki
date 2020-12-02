@@ -24,8 +24,7 @@ Entire Ngamatapouri School roll in their stream beside with water level sensor (
 
 * Steve Cosgrove <steve@rata.co.nz> is a senior lecturer who will bring his experience with Internet of Things (IoT) research to the project.
 
-* Matthew Way <matt@econode.nz> brings 35 years computer experience started with ZX81 at school and never looked back. He has since worked in NZ and overseas on computer networks from mainframes, PC LANs to embedded micro controllers.
-
+* Matthew Way <matt@econode.nz> brings 35 years computer experience started with ZX81 at school and never looked back. He has since worked in NZ and overseas on computer networks from mainframes, PC LANs to embedded micro controllers. <br>
 Matt loves our NZ outdoor environment and working in conservation, while living on Aotea (Great Barrier Island) Matt formed [**Econode**](https://www.econode.nz/home) with a vision of "empowering conservation with technology".
 The last 4 years have been focused on designing and deploying IoT sensor networks in the New Zealand and Australian conservation estates.
 
