@@ -1,6 +1,7 @@
 # Internet of Things Project(s)
 
 Most information about development of this project will be found in the the [Issues discussions](https://github.com/SteveCossy/IOT/issues?utf8=%E2%9C%93&q=is%3Aissue).  Overall information is in the [Operation](https://github.com/SteveCossy/IOT/wiki/Operation) wiki pages.
+A broad summary of the context and some detailed documentation is available [here](https://github.com/SteveCossy/IOT/raw/master/documentation/IoTprojectDocumentation2020Dec02.pdf).
 
 | Git Folder| Contents| Opportunities for research & development|
 | -------------: |:-------------|:-----:|
