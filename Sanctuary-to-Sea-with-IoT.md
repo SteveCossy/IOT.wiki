@@ -10,3 +10,14 @@ This project would cover a range of objectives:
 
 One of our team, Andrew Hornblow, has previously provided technical support to several relevant projects:
 * The [Nelson Te Wairepo/York Stream focus](http://www.nelson.govt.nz/environment/water-3/projectmaitai/te-wairepoyork-stream-focus/) used visualizations and engagement strategies that would be useful in this project. This was part of a [much larger project](http://www.nelson.govt.nz/assets/Environment/Downloads/project-maitai/te-wairepo-york-stream/Te-Wairepo-booklet.pdf#page=8) including workshops such as the one on the last page of this [newsletter](http://www.nelson.govt.nz/assets/Our-council/Downloads/our-nelson/Our-Nelson-Issue-40-7-Mar-2018.pdf#page=8).
+* From Dunedin the [Sounding](http://urbandreambrokerage.org.nz/soundings) was an excellent example of technology playing a part in community engagement.  Something similar might be suitable for this project.
+* There will be potential for including pest trapping, which could be assisted with [electronic lures](https://youtu.be/dqfi-GTrOPE?t=127).  [The kids version of this story starts 3:28 into this video.](https://www.tvnz.co.nz/shows/kea-kids-news/episodes/s2-e11)
+
+* Andrew's Passion is STEM education in all forms.  He brings experience at introducing science, technology, engineering and maths to all levels of compulsory education.
+
+* Steve Cosgrove is a senior lecturer who will bring his experience with Internet of Things (IoT) research to the project.
+
+* Matthew Way <matt@econode.nz>
+
+* Oliver Seiler <oliver@seiler.kiwi>
+
