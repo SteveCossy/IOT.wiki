@@ -22,13 +22,13 @@ Entire Ngamatapouri School roll in their stream beside with water level sensor (
 ## Introducing the current team
 * Andrew's <andrew.hornblow@gmail.com> passion is STEM education in all forms.  He has experience at introducing science, technology, engineering and maths to all levels of compulsory education.
 
-* Steve Cosgrove <steve@rata.co.nz> is a senior lecturer who will bring his experience with Internet of Things (IoT) research to the project.
+* Steve Cosgrove <steve@rata.co.nz> is a senior lecturer at [Whitireia Polytechnic](https://whitireia.ac.nz/) who will bring his experience with Internet of Things (IoT) research to the project.
 
 * Matthew Way <matt@econode.nz> brings 35 years computer experience started with ZX81 at school and never looked back. He has since worked in NZ and overseas on computer networks from mainframes, PC LANs to embedded micro controllers. <br>
 Matt loves our NZ outdoor environment and working in conservation, while living on Aotea (Great Barrier Island) Matt formed [**Econode**](https://www.econode.nz/home) with a vision of "empowering conservation with technology".
 The last 4 years have been focused on designing and deploying IoT sensor networks in the New Zealand and Australian conservation estates.
 
-* Oliver Seiler <oliver@seiler.kiwi>
+* Oliver Seiler <oliver@seiler.kiwi> Oliver has a background in software engineering and electronics, and enjoys prototyping and making things. He has set up a local IoT network around his home in Eastbourne and is engaged in local conservation projects and how they can best make use of modern technology.
 
 ## Other resources and references
 Some ideas on how to use the Internet for societal good: [How women helped build the internet, and why it matters](https://www.theverge.com/2018/3/5/17071792/broad-band-claire-evans-interview-women-internet).
