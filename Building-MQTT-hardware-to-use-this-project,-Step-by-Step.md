@@ -23,8 +23,6 @@ https://docs.github.com/en/free-pro-team@latest/github/authenticating-to-github/
 https://www.cyberciti.biz/faq/how-to-set-up-ssh-keys-on-linux-unix/
 
 ### Create keys on client Linux desktop if required
-[https://www.cyberciti.biz/faq/how-to-set-up-ssh-keys-on-linux-unix/](https://www.cyberciti.biz/faq/how-to-set-up-ssh-keys-on-linux-unix/)
-
 ssh-keygen
 
 ### Copy public key from client to new Raspberry Pi installation
