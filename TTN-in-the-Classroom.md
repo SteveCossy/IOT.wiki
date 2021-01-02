@@ -27,7 +27,7 @@ learnings all round.
 
 This video shows the kind of tree I am barking up....
 [Learning with the Internet of Things - years 5-6](https://technology.tki.org.nz/Technology-in-the-NZC/Digital-technologies-support/Strengthening-digital-technologies/Learning-with-the-internet-of-things#years%205-6)
-Student devices are not necessarily traps but potential new lure and trap ideas...  Classic design a mouse trap 101 (physically and metaphorically).   The teacher in the video above was only part time employed and is now Head of Department.  Shows the potential for engaging learners of All ages at the deepest level in tech through creative learning. Play.
+Student devices are not necessarily traps ([which have become trendy, and profitable for some, with Predator Free NZ](https://predatorfreenz.org/)) but potential new lure and trap ideas...  Classic design a mouse trap 101 (physically and metaphorically).   The teacher in the video above was only part time employed and is now Head of Department.  Shows the potential for engaging learners of All ages at the deepest level in tech through creative learning. Play.
 
 This stuff is what makes me tick... 
 
