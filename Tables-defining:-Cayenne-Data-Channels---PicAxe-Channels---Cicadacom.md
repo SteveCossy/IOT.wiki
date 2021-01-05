@@ -23,6 +23,10 @@ Note - this is implemented in the [MQTTUtils](https://github.com/SteveCossy/IOT/
 |Slider|Analog Output|percent|byte|N|14|Divide by 1 Max 500|
 |GPS Location|DI|Lat Lon Altitude [List]|gps 'm'|O|15|Needs to be past as a list.  Preprocess each part as per Channels G,H,I,J above.|
 |RSSI|DI|float|Byte|V|22|Read from receiving LoRa 1268 module|
+|Temp |AI|float|Word|W||(usually on KeaPatch board)|
+|Light||||X|||
+|QOS||||Y||1-100% maybe based on invalid checksums received|
+|Battery Voltage||||Z||Volts DC supply to PicAxe|
 ||||||||
 |CPU Temp|DI||Byte|CPUtemp|41|Internal Pi value|
 |Errors  |DI||Byte|Status|40|Status Report from Device|
