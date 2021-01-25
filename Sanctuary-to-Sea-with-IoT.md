@@ -12,7 +12,7 @@ This project would cover a range of objectives:
 
 ## Experience in Education and Community
 One of our team, Andrew Hornblow, has previously provided technical support to several relevant projects:
-* The [Nelson Te Wairepo/York Stream focus](http://www.nelson.govt.nz/environment/water-3/projectmaitai/te-wairepoyork-stream-focus/) used visualizations and engagement strategies that would be useful in this project. This was part of a [much larger project](http://www.nelson.govt.nz/assets/Environment/Downloads/project-maitai/te-wairepo-york-stream/Te-Wairepo-booklet.pdf#page=8) including workshops such as the one on the last page of this [newsletter](http://www.nelson.govt.nz/assets/Our-council/Downloads/our-nelson/Our-Nelson-Issue-40-7-Mar-2018.pdf#page=8).
+* In Nelson, the [Te Wairepo/York Stream](http://www.nelson.govt.nz/assets/Environment/Healthy-Streams/Te-Wairepo-Field-Guide-Final.pdf) used visualizations and engagement strategies that would be useful our project. This was part of a [much larger project](http://www.nelson.govt.nz/assets/Environment/Downloads/project-maitai/te-wairepo-york-stream/Te-Wairepo-booklet.pdf#page=8) including workshops such as the one on the last page of this [newsletter](http://www.nelson.govt.nz/assets/Our-council/Downloads/our-nelson/Our-Nelson-Issue-40-7-Mar-2018.pdf#page=8).
 * From Dunedin the [Sounding](http://urbandreambrokerage.org.nz/soundings) was an excellent example of technology playing a part in community engagement.  Something similar might be suitable for this project.
 * There will be potential for including pest trapping, which could be assisted with [electronic lures](https://youtu.be/dqfi-GTrOPE?t=127).  [The kids version of this story starts 3:28 into this video.](https://www.tvnz.co.nz/shows/kea-kids-news/episodes/s2-e11)
 * Enable technology for schools outside the mainstream.
@@ -66,7 +66,7 @@ The 3m DS18B20 probes can give 1cm resolution water level at the same
 time as water temperature.  A separate electric fence wire can give mm
 resolution.
 
-### The basic instrument
+### The Basic Instrument
 This could start with a universal sub-$25 of bare unpackaged
 electronics and a sensor from the suggestions above, that will run off 3x AA alkaline for a year.  Semi
 permanent solar PV / garden light hack options are available.  Might need another $20 for a weather-proof housing.
