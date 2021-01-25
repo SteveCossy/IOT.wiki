@@ -19,6 +19,85 @@ One of our team, Andrew Hornblow, has previously provided technical support to s
 Entire Ngamatapouri School roll in their stream beside with water level sensor (Marley Pipe + Waratah) and temperature sensor (student at back with breadboard). <small>Photo: Andrew Hornblow</small>
 ![9 students and their two teachers with sensors in their stream](https://github.com/SteveCossy/IOT/raw/master/documentation/NgamatapouriSchoolInStream.jpg)
 
+## Some potential ways it could look
+Here are some initial ideas of how people might be part of this project, interspaced with some of the kopapa envisioned by the team.
+
+There is a need to engage people and connect them in a **real** way with a **live** situation; actual stream science.  This engagement must remain financially and conceptually accessible to those who want to engage.  Elaborate commercial systems often miss the engagement and ownership of the science by those who enjoy it.  Wellington City Council, Zealandia and Greater Wellington Regional Council (GW) already express engagement objectives.
+
+### Call to Action
+* Get community involved and build groups of mixed ability, skills,
+qualifications and passion.  Link with those close to or who have access
+to the stream.
+<ul>
+<li>Start with simplest sensors that could be simply and cheaply implemented.  Examples that can be connected to a $50 electronic basic board:</li>
+<ul><li>Temperature (Low-cost sensors (~$5) on 3m leads)</li>
+<li>Conductivity  2 x 4" galv nails</li>
+<li>Water level (Marley down pipe and electric fence wire)</li>
+<li>Possible turbidity - people can get creative on that one</li></ul>
+<li>Other things people might be able to do at home or when out on walks?</li>
+<li>Bucket science to measure suspended solids</li>
+<li>Paper Ph tests could be more a manual spot reading type thing in peoples kitchens using some standard
+approaches.</li>
+</ul>
+
+### Temperature sensors using DS18B20
+Probably the easiest and most accurate thing to start off with.  This is
+an industry standard devices better than 0.5 Deg C accurate out of the
+bag uncalibrated but has resolution up to 1/16th deg C.  As good as a
+traceable standard.  Quality temperature results can straight away
+indicate what O2 levels would be OR Not be available to fish etc
+
+Other devices will yield a trend especially if groups of sensors help build a
+picture length wise along the path of the stream.  E.g. galvanised nails will
+give a good relative conductivity reading trend.  This is most useful if
+there are enough sensors along the stream then where the conductivity
+takes a big leap things like someone is draining something illegally /
+washing chemicals down into the stream.  Andrew found in Nelson case a car
+wash illegally connected / draining incorrectly connected etc
+
+### Conductivity
+Will be just a relative pollution indicator but invaluable for tracking
+down where and What could be going on...  Real time IoT connected
+instruments show up a whole new dimension, a Live - Living kind of map
+of what is going on in real time.
+
+### Water Level
+The 3m DS18B20 probes can give 1cm resolution water level at the same
+time as water temperature.  A separate electric fence wire can give mm
+resolution.
+
+### The basic instrument
+This could start with a universal sub-$25 of bare unpackaged
+electronics and a sensor from the suggestions above, that will run off 3x AA alkaline for a year.  Semi
+permanent solar PV / garden light hack options are available.  Might need another $20 for a weather-proof housing.
+
+### Housing / Enclosures
+Flooding and vandalism are main threats to security of these
+instruments.  Advantage is low cost in case of total loss / theft.
+Sensible location out of sight and on bridge / culvert / non direct
+impact areas is needed.  Making the instrument into an interesting
+attractive artwork with interpretation panel beside track might help.
+
+Creative, artistic reuse of containers or Marley Pipe and fittings for
+the electronics.  Build something creative and place it in something
+novel or stand-out on its own or part of other persons art work.
+
+### Visualisation - Data modulation Art
+Artworks some how.  This could be a 'festival' week or month theme.  As
+in Breath (Nelson) the sensor could modulate an artwork along side the
+stream pathway or some co-creative exhibit or exhibition art space
+remotely in, around the CBD - downtown.  Have the real time data doing
+something creative and blinking out the results and this would be fun
+for users of the walk beside the stream to look out for. 
+* Perhaps E-Glow worms ?
+*  Hidden musical tunes ?
+
+Data sensors distributed along the length of the stream 'streams' time
+and date stamped science in real time up to some sort of a central IoT
+clearing house.  Sensors in streams 'over the fence / within a few 100m,
+in peoples back yard connect for free into the system via volunteer
+domestic Wi-Fi.  WCC infrastructure may also be available in many places.
+
 ## Introducing the current team
 * Andrew's <andrew.hornblow@gmail.com> passion is STEM education in all forms.  He has experience at introducing science, technology, engineering and maths to all levels of compulsory education.
 
