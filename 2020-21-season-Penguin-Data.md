@@ -7,7 +7,7 @@ Page last updated 1 October 3pm
 * Nate is a current post-grad student who has a personal interest in learning how to use data analysis languages.  Easiest way to do this is to have some real data to practise on.
 
 ## History
-For a long time, Andrew has been providing technical assistance to researchers interested in supporting the penguin population around the coast of New Plymouth.  Andrews role in the research is to monitor characteristics of penguin burrows in real time.  This season saw the introduction of RFID tags in some penguins, with Andrew making RFID readers in various formats.  Photos in this album show a lot of details of the project: https://photos.app.goo.gl/CCsQzZSRJTfXYcYb9 <br> Andrew is continually adding photos and screen shots of recent wor (???)  There are also some video IRD camera penguin activity links.
+For a long time, Andrew has been providing technical assistance to researchers interested in supporting the penguin population around the coast of New Plymouth.  Andrews role in the research is to monitor characteristics of penguin burrows in real time.  This season saw the introduction of RFID tags in some penguins, with Andrew making RFID readers in various formats.  Photos in this album show a lot of details of the project: https://photos.app.goo.gl/CCsQzZSRJTfXYcYb9 <br> Andrew is continually adding photos and screen shots of recent work.  There are also some video IRD camera penguin activity links.
 
 ## Data Gathering
 Typically, Andrew's sensor devices (shown in some of the photos above) use low energy, short range, wireless (RF) devices to send sensor data to a gateway.  The gateway is typically a Raspberry Pi with an appropriate RF receiver, which gathers the data and sends it to a cloud provider 'Cayenne'.  Cayenne is an MQTT broker.  Their servers receive data from authenticated gateways.  Other servers can 'subscribe' and receive copies of any data that is 'published' by a gateway.  Cayenne also provides excellent visualization of live data, but Cayenne does not keep all data points for more than a day or so.  Older data is accumulated - Seconds are accumulated into minutes, minutes into hours, hours into days etc.
@@ -73,21 +73,19 @@ simple links etc.  These will chop and change as things grow and new
 devices like GPS and RFID data start to stream or things like use of
 ambient temperature reference fall out of favor.
 
-The data currently being collected includes channel numbers 1 - 26 for environment and battery data, and 30-33 for RFID data.  Andrew might be able to give us a list of what is being recorded in each channel.
-
-This is changing all the time as new equipment is being installed
-but at present 1 Oct 2021  Broadly...
-
+The data currently being collected includes channel numbers 1 - 26 for environment and battery data, and 30-33 for RFID data.  Andrew advises that details of what is being recorded in each channel is changing all the time as new equipment is being installed
+but at present (1 Oct 2021)  Broadly...
+<br>
 4 x Each Mound has each one picaxe that transmits
-- 4x DS18B20 temperature probes to 1 decimal place (may be upgrading to
+- 4 x DS18B20 temperature probes to 1 decimal place (may be upgrading to
 2 shortly)
 - 1 x Solar PV / Battery status
 
-3x RFID readers Ch 31,32,33 (at present - 34th when parts arrive )
-- 1x RFID Mk II reader per mound on a power cord that can be placed over
+3 x RFID readers Ch 31,32,33 (at present - 34th when parts arrive )
+- 1 x RFID Mk II reader per mound on a power cord that can be placed over
 the nest box entrance of any bird(s) of interest
 - 2 x Portable battery powered proposed Mk III reader that has
-directional sensing + RFID to  track  particular birds, situations
+directional sensing + RFID to track particular birds, situations
 - Each RFID has integral unique MOFredquence of the RFID loop tuning  +
 power supply battery status on One common Ch30 Sys Status
 
@@ -106,6 +104,7 @@ This data could be analysed to get information such as:
 * Which burrows have eggs being incubating (temperature never drops to zero as there is always a bird there incubating the egg).
 * When bird roll the eggs over or swap incubating duties (each causes a different, distinctive. fluctuation in temperatures - Andrew might be able to supply examples, or there might be some in the Google Album above).
 * How often, at what time, and other characteristics can be determined about penguins visiting each others burrows.
+* Discriminate a ambient thermal diurnal drift of up to 10 degrees and short term fluctuations over 10 minutes to make a penguin detector. ([Andrew's idea](https://github.com/SteveCossy/IOT/wiki/2020-21-season-Penguin-Data#:~:text=Andrew%20is%20working%20on%20a%20Node%20Red%20Function%20Node%20and%20JSON%20to%20discriminate%20a%20ambient%20thermal%20diurnal%20drift%20of%20up%20to%2010%20degrees%20and%20short%20term%20fluctuations%20over%2010%20minutes%20to%20make%20a%20penguin%20detector))
 
 **Note from Andrew:** Elise will be the best person (Cc'd) to fill in the facts from some
 of my woolly wishful thinking. My own thesis is that a heck of a lot can
