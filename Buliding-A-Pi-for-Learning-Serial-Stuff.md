@@ -96,7 +96,7 @@ The traditional Loop Back is a good starting out system test and educational con
 
 | Pi Command Line example | Top pins in the Pi GPIO header | Diagram showing GPIO pins 8 and 10 looped | Photo of Pi GPIO header with pins looped |
 | :-------------: |:--------------------: | :-----: | :---: |
-|[]!(https://raw.githubusercontent.com/SteveCossy/IOT/master/documentation/images/Pi-CommandLine.png) |![Top pins in the Pi GPIO header](https://raw.githubusercontent.com/SteveCossy/IOT/master/documentation/images/Pi-TopOfGPIO.png) |![Diagram showing GPIO pins 8 and 10 looped](https://raw.githubusercontent.com/SteveCossy/IOT/master/documentation/images/Pi-LoopGPIO.png) |![Photo of Pi GPIO header with pins looped](https://raw.githubusercontent.com/SteveCossy/IOT/master/documentation/images/Pi-PhotoGPIO.png)
+|![](https://raw.githubusercontent.com/SteveCossy/IOT/master/documentation/images/Pi-CommandLine.png) |![Top pins in the Pi GPIO header](https://raw.githubusercontent.com/SteveCossy/IOT/master/documentation/images/Pi-TopOfGPIO.png) |![Diagram showing GPIO pins 8 and 10 looped](https://raw.githubusercontent.com/SteveCossy/IOT/master/documentation/images/Pi-LoopGPIO.png) |![Photo of Pi GPIO header with pins looped](https://raw.githubusercontent.com/SteveCossy/IOT/master/documentation/images/Pi-PhotoGPIO.png)
 
 Teletype Demo:
 With two Pi it is possible to set up a teletype link by connecting the –ve of the two Pi together and the TX of one Pi to the Rx of the other Pi and vica versa.
