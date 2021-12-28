@@ -93,7 +93,8 @@ Remember to exit Minicom or reboot the Pi when not needed.  Only one application
 The traditional Loop Back is a good starting out system test and educational confidence step.  The Loop Back Test for classic [Hello World](https://code.org/helloworld) checks out and confirms that your Pi Com port is all okay.  Try looping pins 8 (Tx Out From Pi Data) to pin 10 (Rx InTo Pi Data).  Use a standard header pin jumper. Double check what you are shorting together!  Type something and you should see what you type on the screen as you type.
 
 **Double check when jumpering and hard wiring to the Pi GPIO**
-| | | |
+| Tables        | Are           | Super  | Cool |
+| ------------- |:-------------:| -----:|
 |![Pi Command Line example](https://raw.githubusercontent.com/SteveCossy/IOT/master/documentation/images/Pi-CommandLine.png) |![Top pins in the Pi GPIO header](https://raw.githubusercontent.com/SteveCossy/IOT/master/documentation/images/Pi-TopOfGPIO.png) |![Diagram showing GPIO pins 8 and 10 looped](https://raw.githubusercontent.com/SteveCossy/IOT/master/documentation/images/Pi-LoopGPIO.png) |![Photo of Pi GPIO header with pins looped](https://raw.githubusercontent.com/SteveCossy/IOT/master/documentation/images/Pi-PhotoGPIO.png)
 
 Teletype Demo:
