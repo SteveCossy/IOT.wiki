@@ -70,7 +70,7 @@ Configure:
 By default it is set to 115200 Baud and has 3.3 volt ‘TTL’ normally high signal lines.  For Cicadacom the serial port needs setting up to ‘talk it down to the humble 2400 baud.  The command console and system chatter needs to be turned off as well.  To set the port up follow the steps in Part 1. above.
  
 3. Minicom Pi Terminal Program
-Minicom is a useful simple serial console tool.  Minicom does not have to be installed but I highly recommend it as handy debug and educational tool.  It is a great teaching aid for demonstrating the passing of data to and from the Raspberry Pi.  A great way to test out the serial port is to use the Minicom program.  Give it a spin. Try the loop back ideas below or even try swapping the Rx and Tx pins with another Pi to make a two way [teletype](https://www.howtogeek.com/727213/what-are-teletypes-and-why-were-they-used-with-computers/#:~:text=paper.%20Here%E2%80%99s%20why.-,What%E2%80%99s%20a%20Teletype%3F,-A%20teletype%20(or) link :) 
+Minicom is a useful simple serial console tool.  Minicom does not have to be installed but I highly recommend it as handy debug and educational tool.  It is a great teaching aid for demonstrating the passing of data to and from the Raspberry Pi.  A great way to test out the serial port is to use the Minicom program.  Give it a spin. Try the loop back ideas below or even try swapping the Rx and Tx pins with another Pi to make a two way [teletype](https://www.howtogeek.com/727213/what-are-teletypes-and-why-were-they-used-with-computers/#:~:text=paper.%20Here%E2%80%99s%20why.-,What%E2%80%99s%20a%20Teletype%3F,-A%20teletype).
 
 To install minicom 
 
@@ -94,8 +94,7 @@ The traditional Loop Back is a good starting out system test and educational con
 
 **Double check when jumpering and hard wiring to the Pi GPIO**
 
-| Tables        | Are           | Super  | Cool |
-| :-------------: |:-------------: | :-----: | :---: |
+| :-------------: |:--------------------: | :-----: | :---: |
 |![Pi Command Line example](https://raw.githubusercontent.com/SteveCossy/IOT/master/documentation/images/Pi-CommandLine.png) |![Top pins in the Pi GPIO header](https://raw.githubusercontent.com/SteveCossy/IOT/master/documentation/images/Pi-TopOfGPIO.png) |![Diagram showing GPIO pins 8 and 10 looped](https://raw.githubusercontent.com/SteveCossy/IOT/master/documentation/images/Pi-LoopGPIO.png) |![Photo of Pi GPIO header with pins looped](https://raw.githubusercontent.com/SteveCossy/IOT/master/documentation/images/Pi-PhotoGPIO.png)
 
 Teletype Demo:
