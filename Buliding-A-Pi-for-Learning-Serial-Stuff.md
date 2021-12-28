@@ -29,15 +29,18 @@ The Raspberry Pi is set up to act like a post office validating, sorting and **P
 
 1. Setting Up a Raspberry Pi:
 * Flash a freshly formatted µSD card class 10/X or better with the latest version of the Raspbian.
-* It is recommended to follow the setup instructions and choose the minimum desktop image from [here](https://www.raspberrypi.org/downloads/raspberry-pi-os/).
+* It is recommended to follow the setup instructions and choose the _**minimum desktop image**_ from [here](https://www.raspberrypi.org/downloads/raspberry-pi-os/).
 * On first boot you will be guided through setting basics up as well as joining local WiFi and updating the system.
 * Follow all the prompts then reboot the pi and check all is working normally.
 
 Optional: manually update the Pi Raspbian Operating system to the Latest Version:
 From a command prompt:
-_**`sudo apt-get update <br>
-or sudo apt update, Y, Y<br>
-sudo apt-get upgrade -y<br>
+_**`sudo apt-get update
+
+or sudo apt update, Y, Y
+
+sudo apt-get upgrade -y
+
 sudo reboot`**_
 To finish and tidy up.
 
