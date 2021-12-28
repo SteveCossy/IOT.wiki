@@ -35,13 +35,13 @@ The Raspberry Pi is set up to act like a post office validating, sorting and **P
 
 Optional: manually update the Pi Raspbian Operating system to the Latest Version:
 From a command prompt:
-_**`sudo apt-get update
+``sudo apt-get update`
 
-or sudo apt update, Y, Y
+`or sudo apt update, Y, Y`
 
-sudo apt-get upgrade -y
+`sudo apt-get upgrade -y`
 
-sudo reboot`**_
+`sudo reboot``
 To finish and tidy up.
 
 Setting up the Pi:From the desktop screen Start Menu:   
