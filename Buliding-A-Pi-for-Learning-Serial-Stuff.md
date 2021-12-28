@@ -33,37 +33,35 @@ The Raspberry Pi is set up to act like a post office validating, sorting and **P
 * On first boot you will be guided through setting basics up as well as joining local WiFi and updating the system.
 * Follow all the prompts then reboot the pi and check all is working normally.
 
-Optional: manually update the Pi Raspbian Operating system to the Latest Version:
+### Optional:
+Manually update the Pi Raspbian Operating system to the Latest Version:
 From a command prompt:
-``sudo apt-get update`
-
-`or sudo apt update, Y, Y`
-
+`sudo apt-get update` or `or sudo apt update, Y, Y`
 `sudo apt-get upgrade -y`
+`sudo reboot` To finish and tidy up.
 
-`sudo reboot``
-To finish and tidy up.
-
-Setting up the Pi:From the desktop screen Start Menu:   
+### Setting up the Pi:
+From the desktop screen Start Menu:   
 - Start > Preferences > Raspberry Pi Configuration > Display to screen resolution if needed (DMT Mode 16) 
 - Start > Preferences > Raspberry Pi Configuration > Interfaces Tab set the following 
-- - Enable SSH
-- - Enable VNC 
-- - Enable the Serial Port
-- - Disable Serial Console
+* * Enable SSH
+* * Enable VNC 
+* * Enable the Serial Port
+* * Disable Serial Console
 Okay > Reboot YES
 
 These settings are also accessible using command line:
-sudo raspi-config Configure: 
-Option 5 – Interface Options P2 – to Enable SSH
-Option 5 – Interface Options P3 – VNC to Enable VNC
-Option 5 – Interface Options P6 – No to enable login shell over serial port
-Then select YES to Enable the Serial Port
-Option 7 – Optional display Option 2 > D1 – Video resolution.  Recommend 16 
-Exit the Raspi-Config utility and choose Yes to reboot or Manually reboot the Pi using
-sudo reboot
+`sudo raspi-config`
+Configure: 
+* Option 5 – Interface Options P2 – to Enable SSH
+* Option 5 – Interface Options P3 – VNC to Enable VNC
+* Option 5 – Interface Options P6 – No to enable login shell over serial port
+* Then select YES to Enable the Serial Port
+* Option 7 – Optional display Option 2 > D1 – Video resolution.  Recommend 16 
+* Exit the Raspi-Config utility and choose Yes to reboot or Manually reboot the Pi using
+`sudo reboot`
 
-2/. Serial Port Taming and Configuration The serial port on the Pi GPIO pins is key to the ‘Cicadacom Method’ The GPIO TTL Serial port and adjacent power pins are a great asset for tinkering, breadboard work and demonstrating low level concepts. Four pins on the Pi GPIO header provide power and a bi directional serial and power interface.  The GPIO port on the Pi is available by default.  It can be used to give direct low level command line access to the Pi using a suitable hardware serial terminal.
+1. Serial Port Taming and Configuration The serial port on the Pi GPIO pins is key to the ‘Cicadacom Method’ The GPIO TTL Serial port and adjacent power pins are a great asset for tinkering, breadboard work and demonstrating low level concepts. Four pins on the Pi GPIO header provide power and a bi directional serial and power interface.  The GPIO port on the Pi is available by default.  It can be used to give direct low level command line access to the Pi using a suitable hardware serial terminal.
  
 By default it is set to 115200 Baud and has 3.3 volt ‘TTL’ normally high signal lines.  For Cicadacom the serial port needs setting up to ‘talk it down to the humble 2400 baud.  The command console and system chatter needs to be turned off as well.  To set the port up follow the steps in Part 1/. above.
  
