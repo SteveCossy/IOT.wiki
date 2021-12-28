@@ -15,26 +15,30 @@ Instructions for Building a Raspberry Pi OS environment that allows for:
 # Cicadacom Run Sheet
 These instructions are in a number of sections.  For use as needed.  Note that any headings can be bookmarked by clicking the link symbol to the left when you mouse over a heading.
 ## Stage One
-If you connect the breadboard onto the Pi and your Run Minicon then you
+Follow this guide then connect the breadboard onto the Pi and run Minicon.  Then you
 should see the CVS data rolling in...
 
 Setting up guide for student projects establishing a basic IoT connection between a Pi Gateway and Cayenne MyDevices IoT MQTT cloud.  Suitable for simple microcontroller projects with low level radio data links.  A Raspberry Pi GPIO Serial Port UART acts as a gateway forwarding sensor data to Cayenne MQTT using a Python script.
 
-Quick Start
-The quick start prompt main steps or commands are in Bold Italic.  
+### Quick Start
+The quick start prompt main steps or commands are in _**Bold Italic**_.
 Background information and links are provided for reference.
  
-OverviewThe Raspberry Pi is set up to act like a post office validating, sorting and PUBlishing data coming in from sensors and devices directly connected to the Pi GPIO Serial Port.  Serial data arriving at the Pi GPIO Serial pins may come directly from sensors or over radio links from remotely connected projects.  The Pi with remote VNC and wifi access makes this flexible a seriously powerful IoT concept.  The Pi running a minimal desktop ‘Rasparian’ image means the Pi can be easily accessed remotely.  Ssh tools or VNC remote that runs standard on the Pi desktop image makes class, lab and development easy for students or absolute beginners.  VNC Reader is available and runs on a range of devices.  At a deeper level ssh can be used with tools such at PuTTy, Filezilla etc at a command line level.
+### Overview
+The Raspberry Pi is set up to act like a post office validating, sorting and **PUB**lishing data coming in from sensors and devices directly connected to the Pi [GPIO](https://projects.raspberrypi.org/en/projects/physical-computing/1#:~:text=General%2DPurpose%20Input/Output) Serial Port.  Serial data arriving at the Pi GPIO Serial pins may come directly from sensors or over radio links from remotely connected projects.  The Pi with remote VNC and wifi access makes this a flexible and seriously powerful IoT concept.  The Pi running a minimal desktop ‘Raspbian’ image means the Pi can be easily accessed remotely.  Ssh tools or VNC remote that runs standard on the Pi desktop image makes class, lab and development easy for students or absolute beginners.  VNC Reader is available and runs on a range of devices.  At a deeper level ssh can be used with tools such at PuTTy, Filezilla etc at a command line level.
 
-1/. Setting Up a Raspberry Pi:
-Flash a freshly formatted uSD card class X or better with the latest version of the Rasparian
-Recommend follow the setup instructions and choose the minimum desktop image from herehttps://www.raspberrypi.org/downloads/raspberry-pi-os/
-On first boot you will be guided though setting basics up as well as joining local wifi and updating the system.
-Follow all the prompts and reboot the pi and check all is working normally 
+1. Setting Up a Raspberry Pi:
+* Flash a freshly formatted µSD card class 10/X or better with the latest version of the Raspbian.
+* It is recommended to follow the setup instructions and choose the minimum desktop image from [here](https://www.raspberrypi.org/downloads/raspberry-pi-os/).
+* On first boot you will be guided through setting basics up as well as joining local WiFi and updating the system.
+* Follow all the prompts then reboot the pi and check all is working normally.
 
-Optional: manually update the Pi Rasparian Operating system to the Latest Version:
+Optional: manually update the Pi Raspbian Operating system to the Latest Version:
 From a command prompt:
-sudo apt-get update	OR sudo apt update, Y, Ysudo apt-get upgrade -ysudo reboot
+_**`sudo apt-get update <br>
+or sudo apt update, Y, Y<br>
+sudo apt-get upgrade -y<br>
+sudo reboot`**_
 To finish and tidy up.
 
 Setting up the Pi:From the desktop screen Start Menu:   
