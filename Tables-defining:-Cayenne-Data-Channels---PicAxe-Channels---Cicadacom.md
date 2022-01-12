@@ -1,10 +1,10 @@
 ## Cicadacom Structure
 Based largely on [https://github.com/SteveCossy/IOT/blob/master/PicAxe/Cicadacom LoRaRssi 1910.bas](https://github.com/SteveCossy/IOT/blob/master/PicAxe/Cicadacom%20LoRaRssi%201910.bas), but tends to vary with each sensor created.
 ([Tables created online from HTML.](https://jmalarcon.github.io/markdowntables/))
-|7 Bytes   |over whatever radio system|between two ASK|or LoRa |radio etc||
+7 Bytes over whatever radio system - ASK or LoRa radio etc.
+|Synch Header (2 bytes)|Node ID|PicAxe Channel|Low byte of Data word|High byte of Data word|Checksum|
 |--- |--- |--- |--- |--- |--- |
-|Synch Header|Node ID|PicAxe Channel|Low byte of Data word|High byte of Data word|Checksum|
-|':0' (2 bytes) synchronises serial input to start of data packet from background noise etc|Single numeric ASCII digit 1 ~ 9 identifies what local Node (generally Pi ) or other 'main system' www connected device|Number allocated to a particular sensor value. Usually will be later used for a Cayenne Channel number which might follow the table below|Data low byte full 8 bit binary 0 ~ 255|Data high byte full 8 bit binary 0 ~ 255|XOR single byte made up of  = Node_ID XOR Channel_ID XOR L_Data XOR H_Data|
+|':0' synchronises serial input to start of data packet from background noise etc|Single numeric ASCII digit 1 ~ 9 identifies what local Node (generally Pi ) or other 'main system' www connected device|Number allocated to a particular sensor value. Usually will be used for a Cayenne Channel number which might follow the table below|Data low byte full 8 bit binary 0 ~ 255|Data high byte full 8 bit binary 0 ~ 255|XOR single byte made up of  = Node_ID XOR Channel_ID XOR L_Data XOR H_Data|
 
 Rx End Error Detection:
 At the RF Rx end these same data are XOR'd with the CS byte and the result will be ZERO = 0 binary IF no individual bits have been corrupted.<br>
