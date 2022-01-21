@@ -166,7 +166,7 @@ Andrew used a very long chain of if statements to:
 * Check that the data value is not outside a reasonable value for that channel, which can be different for each channel depending on what that channel was being used for in a particular situation.
 <br> If the data value is outside the test, then write a null value to the MQTT broker and break out of the client processing loop. ('client.loop()')
 
-I believe that the [DivisorDict] (https://github.com/SteveCossy/IOT/blob/4051d77357cd7dac8b5b240f89c6c34cad97c5a2/LoRaReAd/LoRa_to_MQTT.py#L34) and [ChannelMap](https://github.com/SteveCossy/IOT/blob/4051d77357cd7dac8b5b240f89c6c34cad97c5a2/LoRaReAd/MQTTUtils.py#L101) dictionaries are a mess.  They are unwieldy, poorly thought out, and generally loose.  I do think they are better than 30-odd if statements!
+I believe that the [DivisorDict](https://github.com/SteveCossy/IOT/blob/4051d77357cd7dac8b5b240f89c6c34cad97c5a2/LoRaReAd/LoRa_to_MQTT.py#L34) and [ChannelMap](https://github.com/SteveCossy/IOT/blob/4051d77357cd7dac8b5b240f89c6c34cad97c5a2/LoRaReAd/MQTTUtils.py#L101) dictionaries are a mess.  They are unwieldy, poorly thought out, and generally loose.  I do think they are better than 30-odd if statements!
 
 I can't remember offhand what Serial_to_MQTT uses for this.  I suspect it is something like Save2Cayenne (ref ChannelMap above), and I would welcome a tidier solution!  I believe the tidiest solution would be to build a TOML file that contains all channel-related data, read by whatever modules need it, but I suspect that is out of scope for the current state of this project.
 
