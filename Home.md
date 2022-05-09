@@ -19,8 +19,8 @@ A broad summary of the context and some detailed documentation is available [her
 | [**Visualisation**](https://github.com/SteveCossy/IOT/tree/master/visualisation)|This project was a previous proof of concept Capstone Project, which implements a hosted graphing page.<p>[See the project README.mk file for more information](https://github.com/SteveCossy/IOT/tree/master/visualisation)|This could be re-written to be hosted locally, with far more data storage, manipulation, and visualisation options.|
 # Relevant Publications
 [More details on Google Scholar](https://scholar.google.co.nz/citations?view_op=list_works&hl=en&hl=en&user=1Vml8R8AAAAJ)
-S Cosgrove, M Way, A Way, A Hornblow (2021) [Power Supply Dynamics for Outdoor IoT](https://www.citrenz.ac.nz/conferences/2021/pdf/3.%20CITRENZ%202021%20Paper%20by%20%20Steve%20Cosgrove%20_%20Matthew%20Way_Ann%20Way_%20Andrew%20Hornblow.pdf)
-S Cosgrove, A Hornblow (2018) [Using Environmental Sensors with Mosquitto, Python, and other dangerous components](https://www.citrenz.ac.nz/conferences/2018/pdf/2018CITRENZ_Poster_81_Cosgrove_Sensors.pdf)
-C Thakur, S Cosgrove (2015) [Testing New Zealand Bush Environment Using Simulation
+<br>S Cosgrove, M Way, A Way, A Hornblow (2021) [Power Supply Dynamics for Outdoor IoT](https://www.citrenz.ac.nz/conferences/2021/pdf/3.%20CITRENZ%202021%20Paper%20by%20%20Steve%20Cosgrove%20_%20Matthew%20Way_Ann%20Way_%20Andrew%20Hornblow.pdf)
+<br>S Cosgrove, A Hornblow (2018) [Using Environmental Sensors with Mosquitto, Python, and other dangerous components](https://www.citrenz.ac.nz/conferences/2018/pdf/2018CITRENZ_Poster_81_Cosgrove_Sensors.pdf)
+<br>C Thakur, S Cosgrove (2015) [Testing New Zealand Bush Environment Using Simulation
 Tools](https://www.citrenz.ac.nz/conferences/2015/pdf/2015CITRENZ_3_Poster_Thakur_NZ_Bush_v3.pdf)
-S Cosgrove, V Naik, R Johal (2013) [Wireless Network goes bush: Wifi in Zealandia](https://www.citrenz.ac.nz/conferences/2013/pdf/2013CITRENZ_3_Poster_Cosgrove_37_Wireless.pdf)
+<br>S Cosgrove, V Naik, R Johal (2013) [Wireless Network goes bush: Wifi in Zealandia](https://www.citrenz.ac.nz/conferences/2013/pdf/2013CITRENZ_3_Poster_Cosgrove_37_Wireless.pdf)
