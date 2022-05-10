@@ -24,4 +24,6 @@ A broad summary of the context and some detailed documentation is available [her
 <br>S Cosgrove, A Hornblow (2018) [Using Environmental Sensors with Mosquitto, Python, and other dangerous components](https://www.citrenz.ac.nz/conferences/2018/pdf/2018CITRENZ_Poster_81_Cosgrove_Sensors.pdf)
 <br>C Thakur, S Cosgrove (2015) [Testing New Zealand Bush Environment Using Simulation
 Tools](https://www.citrenz.ac.nz/conferences/2015/pdf/2015CITRENZ_3_Poster_Thakur_NZ_Bush_v3.pdf)
+<br>J Pillai, S Cosgrove, D Strode (2014)[Development of an Optimal Wireless Network Solution to
+Connect End-User Devices in a Bush Environment](https://www.citrenz.ac.nz/conferences/2014/pdf/2014ITx_23_CITRENZ_Poster_Pillai_WirelessNetwork.pdf)
 <br>S Cosgrove, V Naik, R Johal (2013) [Wireless Network goes bush: Wifi in Zealandia](https://www.citrenz.ac.nz/conferences/2013/pdf/2013CITRENZ_3_Poster_Cosgrove_37_Wireless.pdf)
