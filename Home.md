@@ -20,7 +20,7 @@ A broad summary of the context and some detailed documentation is available [her
 # Relevant Publications
 [More details on Google Scholar](https://scholar.google.co.nz/citations?view_op=list_works&hl=en&hl=en&user=1Vml8R8AAAAJ)
 <br>S Cosgrove, M Way, A Way, A Hornblow (2021) [Power Supply Dynamics for Outdoor IoT](https://www.citrenz.ac.nz/conferences/2021/pdf/3.%20CITRENZ%202021%20Paper%20by%20%20Steve%20Cosgrove%20_%20Matthew%20Way_Ann%20Way_%20Andrew%20Hornblow.pdf)
-<br>J Pillai (2019) **Measuring the Performance of IEEE 802.11n & ac Wireless Networks in a Complex Multipath Environment** <small>Unpublished thesis presented in partial fulfillment of the requirements for the degree of Master of Information Technology at Whitireia Polytechnic</small>
+<br>J Pillai (2019) **Measuring the Performance of IEEE 802.11n & ac Wireless Networks in a Complex Multipath Environment** <sub><sup>Unpublished thesis presented in partial fulfillment of the requirements for the degree of Master of Information Technology at Whitireia Polytechnic.</sup></sub>
 <br>S Cosgrove, A Hornblow (2018) [Using Environmental Sensors with Mosquitto, Python, and other dangerous components](https://www.citrenz.ac.nz/conferences/2018/pdf/2018CITRENZ_Poster_81_Cosgrove_Sensors.pdf)
 <br>C Thakur, S Cosgrove (2015) [Testing New Zealand Bush Environment Using Simulation
 Tools](https://www.citrenz.ac.nz/conferences/2015/pdf/2015CITRENZ_3_Poster_Thakur_NZ_Bush_v3.pdf)
