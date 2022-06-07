@@ -27,7 +27,8 @@ This environment could be used to enhance the [Cayenne](https://developers.mydev
 * Raspberry Pi
 * Linux Server
 ### [Arduino](https://www.arduino.cc/en/software) Development
-Implementation of the IoT Infrastructure in this Project using an Arduino environment.  Arduino is the most widely used IoT environment.  It is envisaged that this or Python development would use [Microsoft Visual Studio community edition](https://visualstudio.microsoft.com/vs/community/).  This option might include hardware and software support from [Econode](https://www.econode.nz/).
+Implementation of the IoT Infrastructure in this Project using an Arduino environment.  Arduino is the most widely used IoT environment, with or without [Arduino branded hardware](https://www.arduino.cc/en/hardware).  Code is written using ['Arduino C'](https://gist.github.com/baalexander/8530398).
+<br>It is envisaged that this or Python development would use [Microsoft Visual Studio community edition](https://visualstudio.microsoft.com/vs/community/).  This option might include hardware and software support from [Econode](https://www.econode.nz/).
 ### Further Python Development
 The [Wiki Home Page](https://github.com/SteveCossy/IOT/wiki#internet-of-things-projects) lists some enhancements that could be made to the existing infrastructure.  One option is further streamlining the process of writing the current version of the code to a 'new' Raspberry Pi.
 ### Wireless Field Work
