@@ -20,8 +20,8 @@ Resources currently being used by this project include:
 * Python language, as used in this GitHub repository.
 * [Cayenne](https://developers.mydevices.com/cayenne/features/) provides excellent **real-time** [visualisation of data](https://cayenne.mydevices.com/shared/622c6b9459344369225658c2/project/4e37debb-5ca4-4902-a4b5-c129e45dbf39) and an [MQTT Broker](https://www.catchpoint.com/network-admin-guide/mqtt-broker). 
 * A [Mosquitto Broker](https://mosquitto.org/) have been used in previous projects and could be developed again.
-### [Node RED](https://nodered.org/) Development
-This environment could be used to enhance the [Cayenne](https://developers.mydevices.com/cayenne/features/) immediate visualisation.  Node RED could be used with some sort of simple database for longer-term output and further processing of the data.  Details of requirements could be negotiated with a Project Supervisor or Advisor, and client.
+### [Node-RED](https://nodered.org/) Development
+This environment could be used to enhance the [Cayenne](https://developers.mydevices.com/cayenne/features/) immediate visualisation.  Node-RED could be used with some sort of simple database for longer-term output and further processing of the data.  Details of requirements could be negotiated with a Project Supervisor or Advisor, and client.
 <br>This project would include research and applied work to deploy Node RED on a number of hardware platforms, including 
 * Cloud hosted
 * Raspberry Pi
@@ -34,7 +34,7 @@ The [Wiki Home Page](https://github.com/SteveCossy/IOT/wiki#internet-of-things-p
 Recently (April 2022) the author installed a [TTN](https://www.thethingsnetwork.org/) IoT gateway at a very prominent location in Wellington.  Work is required to document the coverage of this gateway within Zealandia and with wider city (it can be picked up from Petone and Eastbourne).
 <br>This project could be combined with developing tools to display the results of a site survey.
 ### Server Development
-There are options for further refinement of gateway and server devices used in the project. For example, [this interactive dashboard](http://students.pcsupport.ac.nz/OSM/?RSSILatLong.geojson.ZealandiaDec2019) is currently running on a Whitireia School of IT server.  There is a lot of potential to enhance the functionality and ease of use of this server.
+There are options for further refinement of gateway and server devices used in the project. For example, [this interactive dashboard](http://students.pcsupport.ac.nz/OSM/?RSSILatLong.geojson.ZealandiaDec2019) is currently running on a Whitireia School of IT server.  Cayenne have a dashboard 'widget' [that can do this with the same data](https://photos.google.com/share/AF1QipMpx5H7yhAO3pz7FqHvqbKqyKwkwmFPvCHkLkwgWxWQaRkbGtYdeV327odDXFHeKQ/photo/AF1QipO9eoag0xfi3TA4FEZ3-wbshejjLXXLZ2BvuXwI?key=ZTdaOElmVWJuZjA4Mk5vR0dQQVg0Y2lXT050czBR)!  There is a lot of potential to enhance the functionality and ease of use of this server.
 ### [PICAXE](https://picaxe.com/) Development
 For those who are very keen to learn very low-level details of IoT, there is the option of developing and extending the sensors build by Andrew.  There are some examples of [PICAXE BASIC code](https://github.com/SteveCossy/IOT/tree/master/PicAxe) in this repository.
 
