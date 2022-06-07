@@ -15,13 +15,14 @@ It is hoped that students will continue to want to work on this project.  Each s
 ### Current Technologies
 Resources currently being used by this project include:
 * [PICAXE](https://picaxe.com/) Educational processor, also used for long-term projects, as described by Andrew Hornblow in [this presentation](http://tinyurl.com/WandW2020).  PICAXE processors run their own version of the BASIC programming language which has striking similarity to use of low-level [Machine Code](https://www.techtarget.com/whatis/definition/machine-code-machine-language).
-* [MQTT Protocol](https://mqtt.org/) which is very widely used to send data in the form of messages between IoT components.  Note that MQTT relies on having an [MQTT Broker](https://www.catchpoint.com/network-admin-guide/mqtt-broker).  Examples used in this Repository include [Mosquitto](https://mosquitto.org/) and 
+* [MQTT Protocol](https://mqtt.org/) which is very widely used to send data in the form of messages between IoT components.  Note that MQTT relies on having an [MQTT Broker](https://www.catchpoint.com/network-admin-guide/mqtt-broker).  Examples used in this Repository include [Mosquitto](https://mosquitto.org/) and [Cayenne](https://developers.mydevices.com/cayenne/features/).
 * [Raspberry Pi](https://www.raspberrypi.org/) or similar computers for a variety of applications.
 * Various other pieces of hardware comprising sensors, radio transmission devices and random supportive electronics largely developed by Andrew Hornblow.
 * Python language, as used in this GitHub repository.
-* [Mosquitto Brokers](https://mosquitto.org/) have been used in previous projects and could be developed again.
+* [Cayenne](https://developers.mydevices.com/cayenne/features/) provides excellent **real-time** [visualisation of data](https://cayenne.mydevices.com/shared/622c6b9459344369225658c2/project/4e37debb-5ca4-4902-a4b5-c129e45dbf39) and an [MQTT Broker](https://www.catchpoint.com/network-admin-guide/mqtt-broker). 
+* A [Mosquitto Broker](https://mosquitto.org/) have been used in previous projects and could be developed again.
 ### [Node RED](https://nodered.org/) Development
-This environment could be used to enhance the existing visualisation platform in use.  [Cayenne](https://developers.mydevices.com/cayenne/features/) provides excellent real-time visualisation.  Node RED could be used with some sort of simple database for longer-term output and further processing of the data.  Details of requirements could be negotiated with a Project Supervisor or Advisor, and client.
+This environment could be used to enhance the [Cayenne](https://developers.mydevices.com/cayenne/features/) immediate visualisation.  Node RED could be used with some sort of simple database for longer-term output and further processing of the data.  Details of requirements could be negotiated with a Project Supervisor or Advisor, and client.
 <br>This project would include research and applied work to deploy Node RED on a number of hardware platforms, including 
 * Cloud hosted
 * Raspberry Pi
