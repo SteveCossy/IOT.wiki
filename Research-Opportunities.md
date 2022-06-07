@@ -1,4 +1,3 @@
-# Research Opportunities
 This is a living document.  It will change over time.  To follow updates, please log in to GitHub and ['Watch' this repository (menu across the top)](https://raw.githubusercontent.com/SteveCossy/IOT/master/documentation/GitHubWatchMenu.png).  You can also click 'revisions' just below the page header to see what has been changed.
 
 ## SteveCossy/IOT Repository History
