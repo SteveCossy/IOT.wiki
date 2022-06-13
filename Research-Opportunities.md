@@ -36,6 +36,7 @@ Recently (April 2022) the author installed a [TTN](https://www.thethingsnetwork.
 <br>This project could be combined with developing tools to display the results of a site survey.
 ### Server Development
 There are options for further refinement of gateway and server devices used in the project. For example, [this interactive dashboard](http://students.pcsupport.ac.nz/OSM/?RSSILatLong.geojson.ZealandiaDec2019) is currently running on a Whitireia School of IT server.  Cayenne have a dashboard 'widget' [that can do this with the same data](https://photos.google.com/share/AF1QipMpx5H7yhAO3pz7FqHvqbKqyKwkwmFPvCHkLkwgWxWQaRkbGtYdeV327odDXFHeKQ/photo/AF1QipO9eoag0xfi3TA4FEZ3-wbshejjLXXLZ2BvuXwI?key=ZTdaOElmVWJuZjA4Mk5vR0dQQVg0Y2lXT050czBR)!  There is a lot of potential to enhance the functionality and ease of use of this server.
+<br>An option here might be to write a gateway that receives serial communication and formats it into a structure that can be sent over [TTN](https://www.thethingsnetwork.org/).  This could tie together 'University of Shed' low-cost electronics with the robustness of TTN.
 ### [PICAXE](https://picaxe.com/) Development
 For those who are very keen to learn very low-level details of IoT, there is the option of developing and extending the sensors build by Andrew.  There are some examples of [PICAXE BASIC code](https://github.com/SteveCossy/IOT/tree/master/PicAxe) in this repository.
 
