@@ -109,5 +109,16 @@ The last 4 years have been focused on designing and deploying IoT sensor network
 
 * Oliver Seiler <oliver@seiler.kiwi> Oliver has a background in software engineering and electronics, and enjoys prototyping and making things. He has set up a local IoT network around his home in Eastbourne and is engaged in local conservation projects and how they can best make use of modern technology.
 
+## Sanctuary to Sea references
+https://davelintott.photoshelter.com/gallery-image/210323-CentrePort-Zealandia-Sanctuary-to-Sea-Project-MOU/G00002qKIds9rt6M/I0000IcJua3GOi.Q
+https://mountainstoseawellington.org/fish-friendly-te-awa-kaiwharawhara/
+https://archive.gw.govt.nz/assets/Whaitua-Te-Whanganui-a-Tara/Sanctuary-to-Sea-presentation.pdf
+https://www.researchgate.net/figure/Schematic-representation-of-Maori-engagement-process-for-the-Zealandia-Sanctuary-to-Sea_fig2_337608856
+https://newzealandecology.org/article-keywords/sanctuary-sea-initiative
+https://www.visitzealandia.com/Whats-On/ArtMID/1150/ArticleID/118/Sanctuary-to-Sea-the-Waters-Journey
+https://wellington.govt.nz/recreation/outdoors/walks-and-walkways/beyond-the-city/karori-wildlife-sanctuary
+https://www.walkingaccess.govt.nz/track/sanctuary-to-sea-walkway/pdf
+https://www.visitzealandia.com/Whats-On/ArtMID/1150/ArticleID/105/Sanctuary-to-Sea
+
 ## Other resources and references
 Some ideas on how to use the Internet for societal good: [How women helped build the internet, and why it matters](https://www.theverge.com/2018/3/5/17071792/broad-band-claire-evans-interview-women-internet).
