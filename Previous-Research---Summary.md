@@ -6,6 +6,7 @@ I started researching RF transmission in bush in 2013, and have been [publishing
 # Visualisation for Sensor Data
 * The project has generated numerous Cayenne dashboards for specific purposes.
 * An early output was this [Javascript Interactive Map](http://students.pcsupport.ac.nz/OSM/?RSSILatLong.geojson.ZealandiaDec2019) using a GPS sensor created by Andrew, Javascript written by Sherman Percy, and my Python code in between. I also have a [video showing the map being built](https://photos.app.goo.gl/YWVEHTfsa7xKF3At8).
+* Location-based services including field testing can be aided by using [TTN Mapper](https://ttnmapper.org/heatmap/) to make [maps like this one](https://github.com/SteveCossy/IOT/blob/master/documentation/images/signal-2022-04-18-124258_OliverMapper.jpg).
 * Throughout this process data has been collected in CSV files by subscribing to various sensors.
 * Another option is the use of the Flask environment which students used for [this proof of concept](https://github.com/SteveCossy/IOT/tree/master/visualisation).  It retrieves rainfall data from two locations, as monitored by Greater Wellington, then graphs a comparison of the data.
 * Currently options for the Node-Red platform is being investigated as a visualisation platform.
