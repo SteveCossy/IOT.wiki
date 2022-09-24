@@ -40,4 +40,21 @@ There are options for further refinement of gateway and server devices used in t
 ### [PICAXE](https://picaxe.com/) Development
 For those who are very keen to learn very low-level details of IoT, there is the option of developing and extending the sensors build by Andrew.  There are some examples of [PICAXE BASIC code](https://github.com/SteveCossy/IOT/tree/master/PicAxe) in this repository.
 
+Most options for a Capstone Project involve software.  Examples could be:
+
+Use a structure you have to learned in your degree to map out the existing code, showing interrelationships between the various software components and listing the inputs, function, and output of each function in the system.  Having completed that, you could define a set of target functions to be rewritten to be more efficient and implement your proposed changes. 
+There are two parts of the project which deal with visualization.
+CayenneMQTT and WebPy use a combination of Web libraries for Python and Javascript to implement the [GPS plotting](http://students.pcsupport.ac.nz/OSM/?RSSILatLong.geojson.ZealandiaDec2019) system.  This system has some interesting features, but is very rudimentary.  A Capstone Project could document the existing code, define extra functionality that could be added, then redevelop the system, including a specified set of additional features.
+The [Visualisation](https://github.com/SteveCossy/IOT/tree/master/visualisation) project was a previous proof of concept Capstone Project, which implements a [hosted graphing page](https://dash-steve.herokuapp.com/).  This could be re-written to be hosted locally, with far more data storage, manipulation, and visualisation options.
+A Networking project using this IoT infrastructure could focus on the Radio Frequency (RF) components.
+
+
+Plan, document and execute an analysis of the functions of the LoRa modules.  These are highly configurable. Your project could set up a LoRa gateway connected to the Internet and establish a baseline for RF signal reach, using default parameters and tested with a [Software Defined Radio dongle](http://osmocom.org/projects/rtl-sdr/wiki), using [this software](https://www.rtl-sdr.com/rtl-sdr-quick-start-guide/).  The LoRa modules can also be configured to provide low speed Ethernet communication.
+There are a number of factors that can be changed in this setup:
+
+RF configurations settings could be changed, and the signal reach tested for each variation.
+The antennae can be changed.
+Testing can be repeated in a different physical environment.
+Currently the School of Computing has access to LoRa modules using 433 MHz.  If different frequency modules can be obtained, then these could be compared.
+A comparison could be made with 2.4 GHz (wifi) communication.
 
