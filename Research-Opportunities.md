@@ -7,6 +7,8 @@ The [Home Page](https://github.com/SteveCossy/IOT/wiki#internet-of-things-projec
 * [Documentation enhancements](https://capstone.whitireiaweltec.ac.nz/details-iot.html). The key document from this project is available [here](https://github.com/SteveCossy/IOT/blob/master/documentation/IoTprojectDocumentation2020Dec02.pdf).
 * Informal [Node Red](https://nodered.org/) Research was undertaken by a Masters student.
 * [Utilising Bluetooth Low Energy Beacon Technology To Improve Location-Based Information Sharing Processes In Higher Education Institutions](https://capstone.whitireiaweltec.ac.nz/details-postgrad2.html) - 90 Credit thesis for Master of Information Technology.
+* Five Minute Bird Count (5MBC) analysis undergraduate Capstone Project from the 2021/22 summer. This project is not directly related to IoT, but does have an [excellent example of a dashboard](https://rpubs.com/Dagula/878124) giving a useful view of a range of statistics. More details are on this [Whitireia and WelTec web site](https://capstone.whitireiaweltec.ac.nz/details-5mbcdata.html).
+
 
 ## [Published outputs related to this Repository](https://github.com/SteveCossy/IOT/wiki#relevant-publications)
 ## Project ideas for 2022
