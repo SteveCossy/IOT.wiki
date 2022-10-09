@@ -120,5 +120,11 @@ https://wellington.govt.nz/recreation/outdoors/walks-and-walkways/beyond-the-cit
 https://www.walkingaccess.govt.nz/track/sanctuary-to-sea-walkway/pdf
 https://www.visitzealandia.com/Whats-On/ArtMID/1150/ArticleID/105/Sanctuary-to-Sea
 
+## Greater Wellington Regional Council references
+https://www.gw.govt.nz/assets/Documents/2021/12/te_mahere_wai_20211028_v32_DIGI_FINAL.pdf#page=97 <br>
+https://archive.gw.govt.nz/assets/Whaitua-Te-Whanganui-a-Tara/TKT-workshop-notes-29.8.2020.pdf#page=5 <br>
+https://www.gw.govt.nz/document/18282/whaitua-te-whanganui-a-tara-committee-workshop-sanctuary-to-sea-presentationthursday-17-october-2019 and https://www.gw.govt.nz/assets/Documents/2022/04/Sanctuary-to-Sea-presentation.pdf <br>
+https://www.gw.govt.nz/assets/Documents/2022/04/TWT-workshop-notes-22.3.2021.pdf
+
 ## Other resources and references
 Some ideas on how to use the Internet for societal good: [How women helped build the internet, and why it matters](https://www.theverge.com/2018/3/5/17071792/broad-band-claire-evans-interview-women-internet).
