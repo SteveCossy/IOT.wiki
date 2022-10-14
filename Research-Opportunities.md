@@ -3,15 +3,19 @@ This is a living document.  It will change over time.  To follow updates, please
 ## SteveCossy/IOT Repository History
 The [Home Page](https://github.com/SteveCossy/IOT/wiki#internet-of-things-projects) of this Repository Wiki lists and briefly explains the various components that have been built into a type of IoT infrastructure.  Other Wiki pages describe details of projects that have been developed over about five years.  The initial inspiration and on-going application of this GitHub Repository is to [observe and enhance the breeding of penguins](https://github.com/SteveCossy/IOT/wiki/2020-21-season-Penguin-Data) off the coast of Taranaki.
 ## Examples of Student Projects
-* [Enhancements to implementation of this Repository](https://capstone.whitireiaweltec.ac.nz/details-iotmonitoring.html).
-* [Documentation enhancements](https://capstone.whitireiaweltec.ac.nz/details-iot.html). The key document from this project is available [here](https://github.com/SteveCossy/IOT/blob/master/documentation/IoTprojectDocumentation2020Dec02.pdf).
+* Five Minute Bird Count (5MBC) analysis undergraduate Capstone Project from the 2021/22 summer. This project is not directly related to IoT, but does have an [excellent example of a dashboard](https://rpubs.com/Dagula/878124) giving a useful view of a range of statistics. More details are on this [Whitireia and WelTec web site](https://capstone.whitireiaweltec.ac.nz/details-5mbcdata.html).
 * Informal [Node Red](https://nodered.org/) Research was undertaken by a Masters student.
 * [Utilising Bluetooth Low Energy Beacon Technology To Improve Location-Based Information Sharing Processes In Higher Education Institutions](https://capstone.whitireiaweltec.ac.nz/details-postgrad2.html) - 90 Credit thesis for Master of Information Technology.
 * Five Minute Bird Count (5MBC) analysis undergraduate Capstone Project from the 2021/22 summer. This project is not directly related to IoT, but does have an [excellent example of a dashboard](https://rpubs.com/Dagula/878124) giving a useful view of a range of statistics. More details are on this [Whitireia and WelTec web site](https://capstone.whitireiaweltec.ac.nz/details-5mbcdata.html).
+* [Enhancements to implementation of this Repository](https://capstone.whitireiaweltec.ac.nz/details-iotmonitoring.html).
+* [Documentation enhancements](https://capstone.whitireiaweltec.ac.nz/details-iot.html). The key document from this project is available [here](https://github.com/SteveCossy/IOT/blob/master/documentation/IoTprojectDocumentation2020Dec02.pdf).
+* [Enhancements to implementation of this Repository](https://capstone.whitireiaweltec.ac.nz/details-iotmonitoring.html).
+* A 2018 Capstone Project created a Proof of Concept for [Getting Environmental data from an API](https://dash-steve.herokuapp.com/) Enter a date to see recent rainfall at Zealandia and Makara.  Data is gathered using [APIs supplied by Greater Wellington](https://www.hbrc.govt.nz/assets/Document-Library/Council-Data/20170426-HilltopServerTrimmed.pdf) (and [here](http://wateruse.ecan.govt.nz/RiverRecorderQcEcanDaily.hts) ).  [Here is the public 'face' of this data.](http://graphs.gw.govt.nz/), and some API examples: [GW Sites](https://hilltop.gw.govt.nz/data.hts?Service=Hilltop&Request=CollectionList) and [measurements they provide](
+http://hilltop.gw.govt.nz/data.hts?Service=Hilltop&Request=MeasurementList).
 
 
 ## [Published outputs related to this Repository](https://github.com/SteveCossy/IOT/wiki#relevant-publications)
-## Project ideas for 2022
+## Project ideas
 It is hoped that students will continue to want to work on this project.  Each student team can use and enhance the work that has gone on before.  These are predominantly undergraduate Capstone Projects, however, there is also scope for post-graduate projects.
 ### Current Technologies
 Resources currently being used by this project include:
