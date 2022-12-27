@@ -110,6 +110,7 @@ The last 4 years have been focused on designing and deploying IoT sensor network
 * Oliver Seiler <oliver@seiler.kiwi> Oliver has a background in software engineering and electronics, and enjoys prototyping and making things. He has set up a local IoT network around his home in Eastbourne and is engaged in local conservation projects and how they can best make use of modern technology.
 
 ## Sanctuary to Sea references
+[2022 Dec - Update from Zealandia](https://www.linkedin.com/posts/zealandia-ecosanctuary_kia-mouriora-te-kaiwharawhara-sanctuary-to-activity-7012967750511849472-U5f5)<br>
 https://davelintott.photoshelter.com/gallery-image/210323-CentrePort-Zealandia-Sanctuary-to-Sea-Project-MOU/G00002qKIds9rt6M/I0000IcJua3GOi.Q
 https://mountainstoseawellington.org/fish-friendly-te-awa-kaiwharawhara/
 https://archive.gw.govt.nz/assets/Whaitua-Te-Whanganui-a-Tara/Sanctuary-to-Sea-presentation.pdf
