@@ -7,7 +7,7 @@ To engage the community, encouraging schools, households, community groups and o
 This project would cover a range of objectives:
 * Raise awareness of the Sanctuary to Sea project, the walkway, and he ecological and conservations needs of the catchment.  This would include aspects of engagement, education and community empowerment of management of environmental recovery.
 * Provide schools with an opportunity to expand their teaching of STEM topics.  This project could offer opportunities in electronics, coding, web design and maths (statistics).
-* Specifically, primary schools will be looking for ways to implement the [new Primary Computing Curriculum](https://www.computingatschool.org.uk/data/uploads/CASPrimaryComputing.pdf).
+* Specifically, primary schools will be looking for ways to implement the [new Primary Computing Curriculum](https://parents.education.govt.nz/primary-school/learning-at-school/learning-using-digital-technologies/).
 * 'Whitebait' (various kōkopu to be more precise) use the Kaiwharawhara stream.  Perhaps DOC would help with a project to make people more aware of them!  https://newsletters.doc.govt.nz/t/ViewEmail/i/5A9D1274EEEE89712540EF23F30FEDED/8F8EE4835F80A8360CC2E775D3CF5869
 
 ## Experience in Education and Community
