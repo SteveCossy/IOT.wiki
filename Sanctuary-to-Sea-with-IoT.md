@@ -98,6 +98,8 @@ clearing house.  Sensors in streams 'over the fence / within a few 100m,
 in peoples back yard connect for free into the system via volunteer
 domestic Wi-Fi.  WCC infrastructure may also be available in many places.
 
+![Kia Mouriori Te Kaiwharawhara interpretation panel](https://github.com/SteveCossy/IOT/blob/master/documentation/images/20230916_KiaMourioriTeKaiwharawhara.jpg)
+
 ## Introducing the current team
 * Andrew's <andrew.hornblow@gmail.com> passion is STEM education in all forms.  He has experience at introducing science, technology, engineering and maths to all levels of compulsory education.
 
