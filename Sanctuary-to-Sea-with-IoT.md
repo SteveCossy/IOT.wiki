@@ -7,7 +7,7 @@ The Wellington City Council has also documented a [walkway that follows this rou
 ## Vision
 To engage the community, encouraging schools, households, community groups and others to 'adopt' areas of the awa.  They would be encouraged and supported to make low-cost sensors to measure stream health and other environmental factors.  This would be supported by a network of 'gateways' - devices which connect each sensor to the Internet.  Initially gateways could be placed in Wellington City Council owned sites within range.  Schools could also be approached, as well as individuals who live within range of a sensor placed near the awa. In this context the range would depend on topography of the land between the site and the awa.  
 
-## The Internet of Things
+## The Internet of Things (IoT)
 The technologies being used in this project are typical of those widely used to connect millions of sensors and other devices around the world to the Internet or to private networks ('clouds').  This type of infrastructure is commonly referred to as [Internet of Things](https://en.wikipedia.org/wiki/Internet_of_things) or IoT. An example of a network of this type in Wellington is 'smart' street lights that can be centrally controlled or programmed by the City Council.
 
 ## Outcomes
