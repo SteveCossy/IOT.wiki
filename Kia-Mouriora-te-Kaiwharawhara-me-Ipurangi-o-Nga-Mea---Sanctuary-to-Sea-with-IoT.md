@@ -3,7 +3,12 @@ This project was launched at Zealandia in 2017, as a very long-term expansion of
 The Wellington City Council has also documented a [walkway that follows this route](https://wellington.govt.nz/recreation/outdoors/walks-and-walkways/beyond-the-city/karori-wildlife-sanctuary).
 
 ## Vision
-To engage the community, encouraging schools, households, community groups and others to 'adopt' areas of the awa.  They would be encouraged and supported to make low-cost sensors to measure stream health and other environmental factors.  This would be supported by a network of gateways to [The Things Network](https://www.thethingsnetwork.org/).  Initially gateways could be placed in Wellington City Council owned sites within range.  Schools could also be approached, as well as individuals who live within range. In this context the range would depend on topography of the land between the site and the awa.  This can vary between one hundred meters to several kilometers if a site overlooks the Kaiwharawhara stream gorges.
+To engage the community, encouraging schools, households, community groups and others to 'adopt' areas of the awa.  They would be encouraged and supported to make low-cost sensors to measure stream health and other environmental factors.  This would be supported by a network of 'gateways' - devices which connect each sensor to the Internet.  Initially gateways could be placed in Wellington City Council owned sites within range.  Schools could also be approached, as well as individuals who live within range of a sensor placed near the awa. In this context the range would depend on topography of the land between the site and the awa.  
+
+## The Internet of Things
+The technologies being used in this project are typical of those widely used to connect millions of sensors and other devices around the world to the Internet or to private networks ('clouds').  This type of infrastructure is commonly referred to as [Internet of Things](https://en.wikipedia.org/wiki/Internet_of_things) or IoT. An example of a network of this type in Wellington is 'smart' street lights that can be centrally controlled or programmed by the City Council.
+
+## Outcomes
 This project would cover a range of objectives:
 * Raise awareness of the Sanctuary to Sea project, the walkway, and he ecological and conservations needs of the catchment.  This would include aspects of engagement, education and community empowerment of management of environmental recovery.
 * Provide schools with an opportunity to expand their teaching of STEM topics.  This project could offer opportunities in electronics, coding, web design and maths (statistics).
